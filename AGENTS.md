@@ -41,6 +41,7 @@ wc2026/                      # working state (live data + outputs)
   ├── report.csv             # CURRENT baseline (20k sims, official Elo)
   └── report_*.csv           # archived/sensitivity runs
 docs/sessions/               # dated session records (decisions, registered predictions, todos) — read the latest to recover context
+.github/workflows/           # daily-report-issue.yml: turns each pushed session report into a GitHub Issue (assigned to owner -> email)
 archive/                     # original pristine skill zip (pre-calibration)
 ```
 

@@ -1,0 +1,33 @@
+# Real inbox delivery for the daily report: the cloud routine pushes
+# docs/sessions/<date>.md every day; this action turns it into a GitHub Issue
+# assigned to the repo owner -> GitHub sends a real notification email.
+# (The Gmail MCP connector can only create drafts, hence this path.)
+name: Daily report to issue
+
+on:
+  push:
+    branches: [main]
+    paths: ['docs/sessions/**']
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  open-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Create issue from the session report touched by this push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=$(git diff --name-only HEAD^ HEAD -- 'docs/sessions/*.md' | sort | tail -1)
+          if [ -z "$f" ] || [ ! -f "$f" ]; then
+            echo "no session report in this push; skip"; exit 0
+          fi
+          title="WC2026 日报 $(basename "$f" .md)"
+          gh issue create --title "$title" --body-file "$f" \
+            --assignee ArivnK --repo "$GITHUB_REPOSITORY"
