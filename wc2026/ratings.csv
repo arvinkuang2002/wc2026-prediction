@@ -16,6 +16,10 @@
 #   England      adj -0.03 : Saka managing Achilles, available but load-managed.
 #   Argentina    adj -0.03 : Molina (thigh) out ~2-3wk, partly offset by Romero returning to full fitness.
 #   France       adj -0.02 : Ekitike out; squad striker, very deep attack — minimal.
+# Injury update 2026-06-13 (ESPN/RotoWire previews):
+#   Canada       adj -0.10 : Bombito (best CB) OUT for tournament + Flores ACL out. Davies (hamstring) doubtful
+#                            game-to-game — NOT baked in here; apply extra ~-0.08 scenario when he misses.
+#   Morocco      adj -0.05 : Aguerd (1st-choice CB, pubalgia) out for opener, Mazraoui questionable; revisit on return.
 # 2026-06-12 REVIEW correction: top-18 elo replaced by Wikipedia 10-Jun official eloratings.net table
 #   (trueline mirror was stale by up to 44 pts e.g. Belgium 1850->1894, Turkiye 1880->1911). Same provider, same scale.
 team,elo,mv_meur,adj,keeper,crowd,altitude_ok
@@ -23,12 +27,12 @@ Mexico,1875,195,0.00,0.3,1.0,1
 South Korea,1784,143,0.00,0.0,0.2,0
 South Africa,1500,46,0.00,0.0,0.1,1
 Czechia,1731,190,0.00,0.0,0.1,0
-Canada,1805,205,0.00,0.0,0.8,0
+Canada,1805,205,-0.10,0.0,0.8,0
 Switzerland,1891,335,0.00,0.2,0.1,0
 Qatar,1550,20,0.00,0.0,0.1,0
 Bosnia and Herzegovina,1580,150,0.00,0.0,0.2,0
 Brazil,1991,915,-0.12,0.8,0.5,0
-Morocco,1806,490,0.00,0.3,0.2,0
+Morocco,1806,490,-0.05,0.3,0.2,0
 Scotland,1645,177,0.00,0.0,0.1,0
 Haiti,1550,56,0.00,0.0,0.4,0
 United States,1747,380,0.00,0.2,1.0,0
