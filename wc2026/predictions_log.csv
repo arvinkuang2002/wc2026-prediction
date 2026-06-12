@@ -1,0 +1,10 @@
+# Workflow B prediction log. Fill `outcome` (H/D/A) after each match -> calibration.py works on p_home/p_draw/p_away/outcome.
+# mkt_oh/od/oa = pre-match decimal market odds (fetched 2026-06-12: ESPN/FanDuel/covers moneylines) so model-vs-market
+# log-loss can be scored head-to-head once outcomes are in. Model probs computed with k=0.38, injury adj as of 06-12.
+date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
+2026-06-12,Canada,Bosnia and Herzegovina,BMO Field,0.6223,0.2307,0.1469,1.80,3.60,4.80,
+2026-06-12,United States,Paraguay,SoFi Stadium,0.4109,0.2861,0.3030,1.952,3.40,4.10,
+2026-06-13,Australia,Turkiye,BC Place,0.1391,0.2254,0.6355,4.80,3.70,1.714,
+2026-06-13,Qatar,Switzerland,Levi's Stadium,0.0451,0.1225,0.8323,13.0,6.25,1.222,
+2026-06-13,Brazil,Morocco,MetLife Stadium,0.5519,0.2597,0.1884,1.645,3.80,5.50,
+2026-06-13,Haiti,Scotland,Gillette Stadium,0.2295,0.2759,0.4946,5.50,4.10,1.571,

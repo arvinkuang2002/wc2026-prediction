@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "note": "16 host venues. altitude_m drives the altitude penalty; heat_risk (0-2) + covered drive the heat adjustment. Covered/climate-controlled stadiums largely neutralize heat. Verify kickoff times per match from official schedule - afternoon kickoffs in uncovered hot venues matter most.",
+    "verified": "approximate - altitudes are factual, heat_risk is editorial"
+  },
+  "venues": {
+    "Estadio Azteca":          {"city": "Mexico City",    "country": "MEX", "altitude_m": 2240, "covered": false, "heat_risk": 0},
+    "Estadio Akron":           {"city": "Guadalajara",    "country": "MEX", "altitude_m": 1560, "covered": false, "heat_risk": 1},
+    "Estadio BBVA":            {"city": "Monterrey",      "country": "MEX", "altitude_m": 540,  "covered": false, "heat_risk": 2},
+    "MetLife Stadium":         {"city": "East Rutherford","country": "USA", "altitude_m": 3,    "covered": false, "heat_risk": 1},
+    "AT&T Stadium":            {"city": "Arlington",      "country": "USA", "altitude_m": 150,  "covered": true,  "heat_risk": 2},
+    "NRG Stadium":             {"city": "Houston",        "country": "USA", "altitude_m": 15,   "covered": true,  "heat_risk": 2},
+    "Hard Rock Stadium":       {"city": "Miami Gardens",  "country": "USA", "altitude_m": 3,    "covered": false, "heat_risk": 2},
+    "Mercedes-Benz Stadium":   {"city": "Atlanta",        "country": "USA", "altitude_m": 300,  "covered": true,  "heat_risk": 1},
+    "SoFi Stadium":            {"city": "Inglewood",      "country": "USA", "altitude_m": 30,   "covered": true,  "heat_risk": 0},
+    "Levi's Stadium":          {"city": "Santa Clara",    "country": "USA", "altitude_m": 8,    "covered": false, "heat_risk": 0},
+    "Lumen Field":             {"city": "Seattle",        "country": "USA", "altitude_m": 5,    "covered": false, "heat_risk": 0},
+    "Lincoln Financial Field": {"city": "Philadelphia",   "country": "USA", "altitude_m": 12,   "covered": false, "heat_risk": 1},
+    "Gillette Stadium":        {"city": "Foxborough",     "country": "USA", "altitude_m": 89,   "covered": false, "heat_risk": 1},
+    "Arrowhead Stadium":       {"city": "Kansas City",    "country": "USA", "altitude_m": 270,  "covered": false, "heat_risk": 2},
+    "BMO Field":               {"city": "Toronto",        "country": "CAN", "altitude_m": 76,   "covered": false, "heat_risk": 0},
+    "BC Place":                {"city": "Vancouver",      "country": "CAN", "altitude_m": 5,    "covered": true,  "heat_risk": 0}
+  }
+}

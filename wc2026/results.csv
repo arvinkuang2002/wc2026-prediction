@@ -1,0 +1,7 @@
+# Group-stage results played through 2026-06-12 (tournament opened 2026-06-11).
+# Only Day 1 (Group A) matches are final; Wikipedia statbox confirms exactly 2 matches / 5 goals played.
+# June 12 fixtures (Canada-Bosnia, USA-Paraguay) kick off later today and are NOT yet final -> not recorded.
+# Names match groups_2026.json exactly. xG not yet published for these matches; will add in Workflow C.
+home,away,home_goals,away_goals
+Mexico,South Africa,2,0
+South Korea,Czechia,2,1

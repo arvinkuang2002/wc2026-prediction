@@ -1,0 +1,56 @@
+# EXAMPLE ratings - APPROXIMATE values for demonstration. REPLACE with live data before real analysis:
+#   elo      -> eloratings.net (World Football Elo)
+#   mv_meur  -> Transfermarkt national team squad total market value, millions EUR
+#   adj      -> manual z-unit adjustment for injuries/form/fatigue, typical range -0.30..+0.30 (see references/factor-framework.md)
+#   keeper   -> goalkeeper quality z-score, used in penalty shootouts only, range -1..+1
+#   crowd    -> expected crowd-support share at this WC, 0..1 (hosts=1, big diaspora in USA high)
+#   altitude_ok -> 1 if squad routinely plays at altitude (CONMEBOL highland, Mexico, South Africa)
+team,elo,mv_meur,adj,keeper,crowd,altitude_ok
+Mexico,1790,220,0.00,0.3,1.0,1
+South Korea,1745,180,0.00,0.0,0.2,0
+South Africa,1660,60,0.00,0.0,0.1,1
+Czechia,1720,200,0.00,0.0,0.1,0
+Canada,1770,230,0.00,0.0,0.8,0
+Switzerland,1795,280,0.00,0.2,0.1,0
+Qatar,1620,25,0.00,0.0,0.1,0
+Bosnia and Herzegovina,1660,120,0.05,0.0,0.2,0
+Brazil,2030,1100,0.00,0.8,0.5,0
+Morocco,1855,400,0.00,0.3,0.2,0
+Scotland,1700,350,0.00,0.0,0.1,0
+Haiti,1540,40,0.00,0.0,0.4,0
+United States,1760,250,0.00,0.2,1.0,0
+Paraguay,1740,90,0.00,0.0,0.3,0
+Australia,1730,90,0.00,0.0,0.1,0
+Turkiye,1800,480,0.00,0.0,0.3,0
+Germany,1955,880,0.00,0.4,0.2,0
+Ecuador,1850,280,0.00,0.0,0.5,1
+Ivory Coast,1740,250,0.00,0.0,0.1,0
+Curacao,1560,30,0.00,0.0,0.2,0
+Netherlands,1990,800,0.00,0.2,0.1,0
+Japan,1845,330,0.00,0.0,0.2,0
+Tunisia,1700,70,0.00,0.0,0.1,0
+Sweden,1750,300,0.05,0.0,0.1,0
+Belgium,1880,550,0.00,1.0,0.1,0
+Iran,1760,60,0.00,0.0,0.2,0
+Egypt,1740,120,0.00,0.0,0.1,0
+New Zealand,1590,30,0.00,0.0,0.1,0
+Spain,2190,1050,0.00,0.3,0.3,0
+Uruguay,1885,400,0.00,0.2,0.4,0
+Saudi Arabia,1630,40,0.00,0.0,0.1,0
+Cape Verde,1580,35,0.00,0.0,0.1,0
+France,2070,1250,0.00,0.3,0.2,0
+Senegal,1780,320,0.00,0.3,0.2,0
+Norway,1850,500,0.00,0.0,0.1,0
+Iraq,1620,25,0.00,0.0,0.2,0
+Argentina,2160,850,0.00,0.8,0.6,0
+Austria,1800,320,0.00,0.0,0.1,0
+Algeria,1740,160,0.00,0.0,0.2,0
+Jordan,1640,30,0.00,0.0,0.1,0
+Portugal,2010,1050,0.00,0.3,0.3,0
+Colombia,1905,300,0.00,0.0,0.6,1
+Uzbekistan,1670,60,0.00,0.0,0.1,0
+DR Congo,1640,140,0.05,0.0,0.1,0
+England,2080,1500,0.00,0.2,0.2,0
+Croatia,1920,350,0.00,0.2,0.2,0
+Panama,1680,40,0.00,0.0,0.5,0
+Ghana,1670,180,0.00,0.0,0.1,0

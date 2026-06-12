@@ -1,0 +1,51 @@
+"""Workflow B batch runner: predict an upcoming slate of matches and append
+them to predictions_log.csv (p_home,p_draw,p_away,outcome — outcome filled in
+after the matches; calibration.py needs it non-empty).
+
+Edit MATCHES below per matchday, then: python3 predict_slate.py
+"""
+from __future__ import annotations
+import json, os, sys
+
+SKILL = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                      "..", "skill", "worldcup-prediction"))
+sys.path.insert(0, os.path.join(SKILL, "scripts"))
+from model import load_config, load_ratings, build_strengths, predict  # noqa: E402
+
+WD = os.path.dirname(os.path.abspath(__file__))
+
+# (date_ET, home, away, venue-key from venues_2026.json) — fetched 2026-06-12
+MATCHES = [
+    ("2026-06-12", "Canada",        "Bosnia and Herzegovina", "BMO Field"),
+    ("2026-06-12", "United States", "Paraguay",               "SoFi Stadium"),
+    ("2026-06-13", "Australia",     "Turkiye",                "BC Place"),
+    ("2026-06-13", "Qatar",         "Switzerland",            "Levi's Stadium"),
+    ("2026-06-13", "Brazil",        "Morocco",                "MetLife Stadium"),
+    ("2026-06-13", "Haiti",         "Scotland",               "Gillette Stadium"),
+]
+
+cfg = load_config()
+ratings = load_ratings(os.path.join(WD, "ratings.csv"))
+S = build_strengths(ratings, cfg)
+venues = json.load(open(os.path.join(SKILL, "data", "venues_2026.json")))["venues"]
+
+log_path = os.path.join(WD, "predictions_log.csv")
+new_file = not os.path.exists(log_path)
+log = open(log_path, "a")
+if new_file:
+    log.write("# Workflow B prediction log; fill `outcome` (H/D/A) after each match, then calibration.py works on it.\n")
+    log.write("date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome\n")
+
+for date, h, a, vname in MATCHES:
+    r = predict(h, a, ratings, S, cfg, venues[vname])
+    M = r["matrix"]
+    top = sorted(((M[i, j], i, j) for i in range(M.shape[0]) for j in range(M.shape[1])), reverse=True)[:4]
+    print(f"{date} | {h} vs {a} @ {vname}")
+    print(f"   xG {r['lambda_a']:.2f}-{r['lambda_b']:.2f} | "
+          f"{h} {r['p_win_a']:.0%} / draw {r['p_draw']:.0%} / {a} {r['p_win_b']:.0%}")
+    print("   top scores: " + ", ".join(f"{i}-{j} ({p:.0%})" for p, i, j in top))
+    # market odds columns left blank — fetch pre-match decimal 1X2 and fill, so model-vs-market can be scored later
+    log.write(f"{date},{h},{a},{vname},{r['p_win_a']:.4f},{r['p_draw']:.4f},{r['p_win_b']:.4f},,,,\n")
+
+log.close()
+print(f"\nlogged {len(MATCHES)} predictions -> {log_path} (fill outcome H/D/A post-match)")

@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "verified": true,
+    "source": "Official FIFA R32 schedule, cross-checked vs Wikipedia '2026 FIFA World Cup knockout stage' (fetched 2026-06-12). R32 pairings, R16/QF/SF tree, and venues are now official. M73 R_A-R_B (SoFi) confirmed.",
+    "third_place_note": "FIFA allocates qualified thirds to specific R32 matches via an official combination table depending on WHICH groups they come from (the eligible-group sets per slot are noted in each T-slot comment). simulate.py's assign_thirds() still approximates this by mapping the 8 qualified thirds to T1..T8 in group-letter order; small effect on path difficulty, left as-is per skill design. W/R pairings + venues are exact.",
+    "third_slot_eligibility": {
+      "T1_M74": "3rd of A/B/C/D/F", "T2_M77": "3rd of C/D/F/G/H", "T3_M79": "3rd of C/E/F/H/I",
+      "T4_M80": "3rd of E/H/I/J/K", "T5_M81": "3rd of B/E/F/I/J", "T6_M82": "3rd of A/E/H/I/J",
+      "T7_M85": "3rd of E/F/G/I/J", "T8_M87": "3rd of D/E/I/J/L"
+    }
+  },
+  "r32": [
+    {"id": "M73", "slots": ["R_A", "R_B"], "venue": "SoFi Stadium"},
+    {"id": "M74", "slots": ["W_E", "T1"],  "venue": "Gillette Stadium"},
+    {"id": "M75", "slots": ["W_F", "R_C"], "venue": "Estadio BBVA"},
+    {"id": "M76", "slots": ["W_C", "R_F"], "venue": "NRG Stadium"},
+    {"id": "M77", "slots": ["W_I", "T2"],  "venue": "MetLife Stadium"},
+    {"id": "M78", "slots": ["R_E", "R_I"], "venue": "AT&T Stadium"},
+    {"id": "M79", "slots": ["W_A", "T3"],  "venue": "Estadio Azteca"},
+    {"id": "M80", "slots": ["W_L", "T4"],  "venue": "Mercedes-Benz Stadium"},
+    {"id": "M81", "slots": ["W_D", "T5"],  "venue": "Levi's Stadium"},
+    {"id": "M82", "slots": ["W_G", "T6"],  "venue": "Lumen Field"},
+    {"id": "M83", "slots": ["R_K", "R_L"], "venue": "BMO Field"},
+    {"id": "M84", "slots": ["W_H", "R_J"], "venue": "SoFi Stadium"},
+    {"id": "M85", "slots": ["W_B", "T7"],  "venue": "BC Place"},
+    {"id": "M86", "slots": ["W_J", "R_H"], "venue": "Hard Rock Stadium"},
+    {"id": "M87", "slots": ["W_K", "T8"],  "venue": "Arrowhead Stadium"},
+    {"id": "M88", "slots": ["R_D", "R_G"], "venue": "AT&T Stadium"}
+  ],
+  "r16": [["M73","M75"],["M74","M77"],["M76","M78"],["M79","M80"],["M83","M84"],["M81","M82"],["M86","M88"],["M85","M87"]],
+  "qf":  [[1,0],[4,5],[2,3],[6,7]],
+  "sf":  [[0,1],[2,3]],
+  "final_venue": "MetLife Stadium"
+}

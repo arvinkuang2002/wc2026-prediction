@@ -1,0 +1,53 @@
+# Champion (outright winner) odds — consensus of 3 books, fetched 2026-06-12. Decimal odds.
+# Book1 = bet365 (fractional, ~10-11 Jun). Book2 = Kalshi via covers.com. Book3 = US sportsbook full-48 list (Yahoo/CBS).
+# Value = mean of available books per team. simulate.py strips the overround across the full 48-team field.
+# Top of market: Spain ~5.75, France ~6.24 (Spain narrow favourite, ~17% implied pre-strip).
+team,champion_odds_decimal
+Spain,5.75
+France,6.24
+England,8.75
+Portugal,9.28
+Argentina,11.04
+Brazil,11.08
+Germany,16.43
+Netherlands,20.31
+Norway,37.0
+Belgium,38.74
+Colombia,45.5
+Morocco,51.75
+Mexico,55.24
+Japan,54.91
+United States,56.75
+Senegal,101.0
+Uruguay,67.0
+Turkiye,80.0
+Croatia,81.0
+Ecuador,81.0
+Switzerland,100.0
+Sweden,101.0
+Austria,151.0
+Canada,151.0
+Ivory Coast,201.0
+Algeria,251.0
+Bosnia and Herzegovina,251.0
+Czechia,251.0
+Egypt,251.0
+South Korea,251.0
+Paraguay,251.0
+Scotland,251.0
+Australia,501.0
+Ghana,501.0
+Iran,501.0
+Tunisia,501.0
+DR Congo,751.0
+Cape Verde,1001.0
+Iraq,1001.0
+Jordan,1001.0
+New Zealand,1001.0
+Panama,1001.0
+Qatar,1001.0
+Saudi Arabia,1001.0
+South Africa,1001.0
+Uzbekistan,1001.0
+Curacao,2501.0
+Haiti,2501.0
