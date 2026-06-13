@@ -1,73 +1,49 @@
-# wc2026 ratings — LIVE DATA bootstrap, fetched 2026-06-12
-# elo     -> World Football Elo, eloratings.net (full-48 mirror trueline.online/elo, snapshot ~10 Jun 2026;
-#            cross-checked vs Wikipedia "World Football Elo Ratings" top-20 table dated 10 Jun 2026). One provider, one scale.
-# mv_meur -> Transfermarkt national-team squad total value. Source: GiveMeSport "every squad ranked by combined value"
-#            (Transfermarkt, as of 4 Jun 2026), GBP figures converted to EUR x1.16 (France GBP1.32bn -> EUR1.53bn,
-#            cross-checks Yahoo/Transfermarkt EUR1.52bn). Currency factor is z-score-invariant in the model.
-# adj     -> Tier-2 manual z-adjustment. Only INJURY-grounded, documented, dated (see lines below). No fatigue/H2H/narrative
-#            stacking. Playoff-winner momentum intentionally 0 (already carried in Elo; adding would double-count).
-# keeper  -> shootout-only GK z (-1..+1). crowd -> quasi-home support share in N.America (0..1). altitude_ok -> 1 if highland-acclimatized.
-#
-# Injury notes (fetched 2026-06-12, ESPN/Flashscore/BeSoccer trackers):
-#   Brazil       adj -0.12 : Rodrygo torn ACL (out), Estevao off squad (hamstring), Neymar not yet full training.
-#   Netherlands  adj -0.12 : Xavi Simons torn ACL (out) + Jurrien Timber out — two first-choice contributors.
-#   Germany      adj -0.05 : Gnabry (adductor) out; squad attacker, not nailed starter.
-#   Spain        adj -0.05 : Fermin Lopez (metatarsal surgery) out; rotation midfielder.
-#   England      adj -0.03 : Saka managing Achilles, available but load-managed.
-#   Argentina    adj -0.03 : Molina (thigh) out ~2-3wk, partly offset by Romero returning to full fitness.
-#   France       adj -0.02 : Ekitike out; squad striker, very deep attack — minimal.
-# Injury update 2026-06-13 (ESPN/RotoWire previews):
-#   Canada       adj -0.10 : Bombito (best CB) OUT for tournament + Flores ACL out. Davies (hamstring) doubtful
-#                            game-to-game — NOT baked in here; apply extra ~-0.08 scenario when he misses.
-#   Morocco      adj -0.05 : Aguerd (1st-choice CB, pubalgia) out for opener, Mazraoui questionable; revisit on return.
-# 2026-06-12 REVIEW correction: top-18 elo replaced by Wikipedia 10-Jun official eloratings.net table
-#   (trueline mirror was stale by up to 44 pts e.g. Belgium 1850->1894, Turkiye 1880->1911). Same provider, same scale.
 team,elo,mv_meur,adj,keeper,crowd,altitude_ok
-Mexico,1875,195,0.00,0.3,1.0,1
-South Korea,1784,143,0.00,0.0,0.2,0
-South Africa,1500,46,0.00,0.0,0.1,1
-Czechia,1731,190,0.00,0.0,0.1,0
-Canada,1805,205,-0.10,0.0,0.8,0
-Switzerland,1891,335,0.00,0.2,0.1,0
-Qatar,1550,20,0.00,0.0,0.1,0
-Bosnia and Herzegovina,1580,150,0.00,0.0,0.2,0
-Brazil,1991,915,-0.12,0.8,0.5,0
-Morocco,1806,490,-0.05,0.3,0.2,0
-Scotland,1645,177,0.00,0.0,0.1,0
-Haiti,1550,56,0.00,0.0,0.4,0
-United States,1747,380,0.00,0.2,1.0,0
-Paraguay,1833,158,0.00,0.0,0.3,0
-Australia,1774,74,0.00,0.0,0.1,0
-Turkiye,1911,475,0.00,0.0,0.3,0
-Germany,1932,1000,-0.05,0.4,0.2,0
-Ecuador,1938,377,0.00,0.0,0.5,1
-Ivory Coast,1650,530,0.00,0.0,0.1,0
-Curacao,1500,26,0.00,0.0,0.2,0
-Netherlands,1948,840,-0.12,0.2,0.1,0
-Japan,1906,280,0.00,0.0,0.2,0
-Tunisia,1630,70,0.00,0.0,0.1,0
-Sweden,1660,430,0.00,0.0,0.1,0
-Belgium,1894,545,0.00,1.0,0.1,0
-Iran,1755,33,0.00,0.0,0.2,0
-Egypt,1659,135,0.00,0.0,0.1,0
-New Zealand,1500,35,0.00,0.0,0.1,0
-Spain,2157,1265,-0.05,0.3,0.3,0
-Uruguay,1892,405,0.00,0.2,0.4,0
-Saudi Arabia,1635,37,0.00,0.0,0.1,0
-Cape Verde,1500,56,0.00,0.0,0.1,0
-France,2063,1530,-0.02,0.3,0.2,0
-Senegal,1869,475,0.00,0.3,0.2,0
-Norway,1914,600,0.00,0.0,0.1,0
-Iraq,1600,21,0.00,0.0,0.2,0
-Argentina,2115,820,-0.03,0.8,0.6,0
-Austria,1818,273,0.00,0.0,0.1,0
-Algeria,1728,260,0.00,0.0,0.2,0
-Jordan,1689,20,0.00,0.0,0.1,0
-Portugal,1989,1020,0.00,0.3,0.3,0
-Colombia,1982,305,0.00,0.0,0.6,1
-Uzbekistan,1728,70,0.00,0.0,0.1,0
-DR Congo,1550,150,0.00,0.0,0.1,0
-England,2024,1310,-0.03,0.2,0.2,0
-Croatia,1912,385,0.00,0.2,0.2,0
-Panama,1733,35,0.00,0.0,0.5,0
-Ghana,1620,230,0.00,0.0,0.1,0
+Mexico,1882.764261907636,195.0,0.0,0.3,1.0,1
+South Korea,1805.2156523811784,143.0,0.0,0.0,0.2,0
+South Africa,1492.235738092364,46.0,0.0,0.0,0.1,1
+Czechia,1709.7843476188216,190.0,0.0,0.0,0.1,0
+Canada,1790.7486631500915,205.0,-0.1,0.0,0.8,0
+Switzerland,1891.0,335.0,0.0,0.2,0.1,0
+Qatar,1550.0,20.0,0.0,0.0,0.1,0
+Bosnia and Herzegovina,1594.2513368499085,150.0,0.0,0.0,0.2,0
+Brazil,1991.0,915.0,-0.12,0.8,0.5,0
+Morocco,1806.0,490.0,-0.05,0.3,0.2,0
+Scotland,1645.0,177.0,0.0,0.0,0.1,0
+Haiti,1550.0,56.0,0.0,0.0,0.4,0
+United States,1801.3634632732148,380.0,0.0,0.2,1.0,0
+Paraguay,1778.6365367267852,158.0,0.0,0.0,0.3,0
+Australia,1774.0,74.0,0.0,0.0,0.1,0
+Turkiye,1911.0,475.0,0.0,0.0,0.3,0
+Germany,1932.0,1000.0,-0.05,0.4,0.2,0
+Ecuador,1938.0,377.0,0.0,0.0,0.5,1
+Ivory Coast,1650.0,530.0,0.0,0.0,0.1,0
+Curacao,1500.0,26.0,0.0,0.0,0.2,0
+Netherlands,1948.0,840.0,-0.12,0.2,0.1,0
+Japan,1906.0,280.0,0.0,0.0,0.2,0
+Tunisia,1630.0,70.0,0.0,0.0,0.1,0
+Sweden,1660.0,430.0,0.0,0.0,0.1,0
+Belgium,1894.0,545.0,0.0,1.0,0.1,0
+Iran,1755.0,33.0,0.0,0.0,0.2,0
+Egypt,1659.0,135.0,0.0,0.0,0.1,0
+New Zealand,1500.0,35.0,0.0,0.0,0.1,0
+Spain,2157.0,1265.0,-0.05,0.3,0.3,0
+Uruguay,1892.0,405.0,0.0,0.2,0.4,0
+Saudi Arabia,1635.0,37.0,0.0,0.0,0.1,0
+Cape Verde,1500.0,56.0,0.0,0.0,0.1,0
+France,2063.0,1530.0,-0.02,0.3,0.2,0
+Senegal,1869.0,475.0,0.0,0.3,0.2,0
+Norway,1914.0,600.0,0.0,0.0,0.1,0
+Iraq,1600.0,21.0,0.0,0.0,0.2,0
+Argentina,2115.0,820.0,-0.03,0.8,0.6,0
+Austria,1818.0,273.0,0.0,0.0,0.1,0
+Algeria,1728.0,260.0,0.0,0.0,0.2,0
+Jordan,1689.0,20.0,0.0,0.0,0.1,0
+Portugal,1989.0,1020.0,0.0,0.3,0.3,0
+Colombia,1982.0,305.0,0.0,0.0,0.6,1
+Uzbekistan,1728.0,70.0,0.0,0.0,0.1,0
+DR Congo,1550.0,150.0,0.0,0.0,0.1,0
+England,2024.0,1310.0,-0.03,0.2,0.2,0
+Croatia,1912.0,385.0,0.0,0.2,0.2,0
+Panama,1733.0,35.0,0.0,0.0,0.5,0
+Ghana,1620.0,230.0,0.0,0.0,0.1,0

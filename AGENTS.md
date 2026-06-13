@@ -52,7 +52,19 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-12** (tournament opened Jun 11):
+As of **2026-06-13** (see docs/sessions/2026-06-13.md; the 06-12 bootstrap below remains the methodology baseline):
+
+- Matchday 2 in: Canada 1-1 Bosnia, USA 4-1 Paraguay. Elo updated for the first
+  time (all 4 finished matches; USA +54, Paraguay -54). Re-sim: USA advance
+  78%→99%, Paraguay 68%→39%; champion top (Spain 22 / Argentina 16 / France 15)
+  essentially unchanged.
+- **First backtest (docs/scoreboard.md): model LOST to market on both
+  pre-registered matches** (model log-loss 1.158 vs market 1.020; edge bets
+  -100% ROI). Model-as-predictor is fine (4 matches, 3/4, log-loss 0.867 < coin
+  flip). Read: model may be "anti-favourite" too hard (under-rated USA). n is
+  tiny — not a verdict. Run `wc2026/backtest.py` after each matchday.
+
+Methodology baseline (2026-06-12 bootstrap):
 
 - Workflow A bootstrap complete + same-day sensitivity review.
 - `k` calibrated **0.30 → 0.38** against 5 group-match 1X2 anchors
