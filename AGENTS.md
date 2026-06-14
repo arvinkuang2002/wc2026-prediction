@@ -52,17 +52,25 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-13** (see docs/sessions/2026-06-13.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-14** (see docs/sessions/2026-06-14.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Matchday 2 in: Canada 1-1 Bosnia, USA 4-1 Paraguay. Elo updated for the first
-  time (all 4 finished matches; USA +54, Paraguay -54). Re-sim: USA advance
-  78%→99%, Paraguay 68%→39%; champion top (Spain 22 / Argentina 16 / France 15)
-  essentially unchanged.
-- **First backtest (docs/scoreboard.md): model LOST to market on both
-  pre-registered matches** (model log-loss 1.158 vs market 1.020; edge bets
-  -100% ROI). Model-as-predictor is fine (4 matches, 3/4, log-loss 0.867 < coin
-  flip). Read: model may be "anti-favourite" too hard (under-rated USA). n is
-  tiny — not a verdict. Run `wc2026/backtest.py` after each matchday.
+- Day 3 in (all double-sourced): Brazil 1-1 Morocco, Qatar 1-1 Switzerland,
+  Haiti 0-1 Scotland, Australia 2-0 Turkiye. Elo updated score-only. Group-stage
+  swings: Australia advance 42%→92%, Turkiye 90%→58%, Scotland 53%→78%,
+  Switzerland 97%→86%, Qatar 19%→31%, Haiti 22%→6%. Champion top 15 essentially
+  unchanged (Spain 22 / Argentina 17 / France 15); weak-team results don't move
+  the title race.
+- **Backtest now 6 matches: model STILL losing to market** (model log-loss 1.409
+  vs market 1.242; edge bets 0/5, -100% ROI). The 06-13 batch were upsets
+  (Qatar/Australia/Brazil-draw) where model AND market both backed favourites —
+  model more confident, so penalised harder. Combined with 06-12's USA miss
+  (opposite direction), the read is now **model is over-confident overall (k may
+  be too high), not directionally biased.** Model-only log-loss decayed to 1.095
+  ≈ coin flip (1.099) over 8 matches. **n still too small — do NOT touch k until
+  ≥15 outcomes (~06-17/18), then run calibration.py.**
+- Next-day headline divergence (registered, watch only): **Ivory Coast v Ecuador
+  — model Ecuador 60% vs market 40% (+21pp).** Treat with caution given the
+  model's 0/6 divergence record.
 
 Methodology baseline (2026-06-12 bootstrap):
 

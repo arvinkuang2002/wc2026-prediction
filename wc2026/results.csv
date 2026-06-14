@@ -8,3 +8,10 @@ South Korea,Czechia,2,1
 # 2026-06-12 (ET) Matchday 2 — final, double-sourced (ESPN + FOX/Yahoo/FIFA):
 Canada,Bosnia and Herzegovina,1,1
 United States,Paraguay,4,1
+# 2026-06-13 (Day 3) — final, double-sourced (ESPN + FOX/VAVEL/Yahoo/Al Jazeera/FIFA).
+# Australia-Turkiye kicked off 21:00 PT 6/13 (=04:00 UTC 6/14); finished ~06:00 UTC, before the 06:30 trigger.
+# xG not double-sourceable full-time (FBref/ESPN 403); recorded score-only, consistent with prior days.
+Brazil,Morocco,1,1
+Qatar,Switzerland,1,1
+Haiti,Scotland,0,1
+Australia,Turkiye,2,0

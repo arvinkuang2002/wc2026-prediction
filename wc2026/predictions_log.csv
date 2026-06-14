@@ -7,7 +7,12 @@
 date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 2026-06-12,Canada,Bosnia and Herzegovina,BMO Field,0.5979,0.2402,0.1619,1.80,3.60,4.80,D
 2026-06-12,United States,Paraguay,SoFi Stadium,0.4109,0.2861,0.3030,1.952,3.40,4.10,H
-2026-06-14,Australia,Turkiye,BC Place,0.1391,0.2254,0.6355,4.80,3.70,1.714,
-2026-06-13,Qatar,Switzerland,Levi's Stadium,0.0451,0.1225,0.8323,13.0,6.25,1.222,
-2026-06-13,Brazil,Morocco,MetLife Stadium,0.5642,0.2556,0.1802,1.645,3.80,5.50,
-2026-06-13,Haiti,Scotland,Gillette Stadium,0.2295,0.2759,0.4946,5.50,4.10,1.571,
+2026-06-14,Australia,Turkiye,BC Place,0.1391,0.2254,0.6355,4.80,3.70,1.714,H
+2026-06-13,Qatar,Switzerland,Levi's Stadium,0.0451,0.1225,0.8323,13.0,6.25,1.222,D
+2026-06-13,Brazil,Morocco,MetLife Stadium,0.5642,0.2556,0.1802,1.645,3.80,5.50,D
+2026-06-13,Haiti,Scotland,Gillette Stadium,0.2295,0.2759,0.4946,5.50,4.10,1.571,A
+# 2026-06-14 Day-4 market lines (decimal 1X2 consensus, fetched 06-14: FanDuel/bet365/Oddspedia/CBS via covers/ESPN).
+2026-06-14,Germany,Curacao,NRG Stadium,0.9095,0.0709,0.0196,1.04,19.0,101.0,
+2026-06-14,Netherlands,Japan,AT&T Stadium,0.4380,0.2826,0.2794,2.00,3.65,3.55,
+2026-06-14,Ivory Coast,Ecuador,Lincoln Financial Field,0.1559,0.2418,0.6023,3.70,2.85,2.45,
+2026-06-14,Sweden,Tunisia,Estadio BBVA,0.5132,0.2754,0.2115,1.91,3.40,4.20,
