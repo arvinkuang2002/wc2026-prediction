@@ -15,3 +15,10 @@ Brazil,Morocco,1,1
 Qatar,Switzerland,1,1
 Haiti,Scotland,0,1
 Australia,Turkiye,2,0
+# 2026-06-14 (Day 4, ET) — final, double-sourced (ESPN + FOX Sports + FIFA match centre).
+# Sweden-Tunisia kicked off 18:00 PT 6/14 (=02:00 UTC 6/15); finished ~04:00 UTC, before the 06:30 trigger.
+# xG not double-sourceable full-time (FBref/ESPN 403 persist); recorded score-only, consistent with prior days.
+Germany,Curacao,7,1
+Netherlands,Japan,2,2
+Ivory Coast,Ecuador,1,0
+Sweden,Tunisia,5,1

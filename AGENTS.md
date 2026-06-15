@@ -52,25 +52,34 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-14** (see docs/sessions/2026-06-14.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-15** (see docs/sessions/2026-06-15.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Day 3 in (all double-sourced): Brazil 1-1 Morocco, Qatar 1-1 Switzerland,
-  Haiti 0-1 Scotland, Australia 2-0 Turkiye. Elo updated score-only. Group-stage
-  swings: Australia advance 42%→92%, Turkiye 90%→58%, Scotland 53%→78%,
-  Switzerland 97%→86%, Qatar 19%→31%, Haiti 22%→6%. Champion top 15 essentially
-  unchanged (Spain 22 / Argentina 17 / France 15); weak-team results don't move
-  the title race.
-- **Backtest now 6 matches: model STILL losing to market** (model log-loss 1.409
-  vs market 1.242; edge bets 0/5, -100% ROI). The 06-13 batch were upsets
-  (Qatar/Australia/Brazil-draw) where model AND market both backed favourites —
-  model more confident, so penalised harder. Combined with 06-12's USA miss
-  (opposite direction), the read is now **model is over-confident overall (k may
-  be too high), not directionally biased.** Model-only log-loss decayed to 1.095
-  ≈ coin flip (1.099) over 8 matches. **n still too small — do NOT touch k until
-  ≥15 outcomes (~06-17/18), then run calibration.py.**
-- Next-day headline divergence (registered, watch only): **Ivory Coast v Ecuador
-  — model Ecuador 60% vs market 40% (+21pp).** Treat with caution given the
-  model's 0/6 divergence record.
+- Day 4 in (all double-sourced ESPN+FOX+FIFA): Germany 7-1 Curacao, Netherlands
+  2-2 Japan, Ivory Coast 1-0 Ecuador (Amad 90'), Sweden 5-1 Tunisia. Elo updated
+  score-only. P_r32 swings: Sweden 61%→97%, Ivory Coast 71%→98%, Tunisia 24%→4%,
+  Ecuador 97%→87%, Curacao 6%→2%. Champion top 15 stable (Spain 22.1 / Argentina
+  17.7 / France 15.4); biggest champ moves Germany 3.0→4.0 (7-1 rout) and Ecuador
+  2.1→1.1 (lost). Robust edges hold: Argentina +9.7pp, Spain +6.9pp; negatives
+  Brazil −2.9 / Portugal −2.3 / Netherlands −2.1.
+- **Backtest now 10 matches: market still ahead but gap narrowing** (model
+  log-loss 1.234 vs market 1.090, gap 0.144 < yesterday's 0.167). Edge bets 7 ×
+  −3.35u (−48% ROI) — Netherlands draw +2.65u was the FIRST winning bet. On 6/14
+  the model BEAT the market on 2 of 4 (Netherlands, Sweden), lost 2 (Germany
+  marginal, Ivory Coast big). Model-only log-loss recovered to 1.018 (< 1.099
+  coin flip) on Germany 7-1 / Sweden 5-1 routs. Read still "model mildly
+  over-confident," but the mixed 6/14 record weakens the "k definitely too high"
+  case. **n=10 still < 15 — do NOT touch k / run calibration.py until ≥15 outcomes
+  (~06-16/17).**
+- Registered divergence record now **0/2** (USA, Ecuador both lost). Ivory Coast
+  1-0 Ecuador falsified yesterday's headline (model Ecuador 60% vs market 40%).
+- **adj change: Uruguay 0.0 → −0.15** (2026-06-15): de Arrascaeta OUT (collarbone),
+  Araujo (calf) & Gimenez (ankle) doubtful — 1 playmaker + 2 first-choice CBs out
+  vs Saudi Arabia. Single-match availability tweak; champion report.csv is the
+  pre-adj 20k baseline (Uruguay 1.3% champ, <0.2pp impact). Revisit when fit.
+- Next-day headline divergence (6/15, registered, watch only): **Saudi Arabia v
+  Uruguay — model Uruguay 73% vs market 63% (+10pp, post-adj).** All four 6/15
+  divergences are "model more bullish on the favourite" — the exact pattern that
+  has burned it; treat with caution.
 
 Methodology baseline (2026-06-12 bootstrap):
 

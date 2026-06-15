@@ -14,12 +14,12 @@ from model import load_config, load_ratings, build_strengths, predict  # noqa: E
 
 WD = os.path.dirname(os.path.abspath(__file__))
 
-# (date_ET, home, away, venue-key from venues_2026.json) — Day 4 slate fetched 2026-06-14
+# (date_ET, home, away, venue-key from venues_2026.json) — Day 5 slate fetched 2026-06-15
 MATCHES = [
-    ("2026-06-14", "Germany",     "Curacao", "NRG Stadium"),               # Group E, Houston
-    ("2026-06-14", "Netherlands", "Japan",   "AT&T Stadium"),              # Group F, Arlington
-    ("2026-06-14", "Ivory Coast", "Ecuador", "Lincoln Financial Field"),   # Group E, Philadelphia
-    ("2026-06-14", "Sweden",      "Tunisia", "Estadio BBVA"),              # Group F, Monterrey MX
+    ("2026-06-15", "Spain",        "Cape Verde",  "Mercedes-Benz Stadium"),  # Group H, Atlanta
+    ("2026-06-15", "Belgium",      "Egypt",       "Lumen Field"),            # Group G, Seattle
+    ("2026-06-15", "Saudi Arabia", "Uruguay",     "Hard Rock Stadium"),      # Group H, Miami Gardens
+    ("2026-06-15", "Iran",         "New Zealand", "SoFi Stadium"),           # Group G, Inglewood
 ]
 
 cfg = load_config()
