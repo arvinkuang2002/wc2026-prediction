@@ -22,3 +22,10 @@ Germany,Curacao,7,1
 Netherlands,Japan,2,2
 Ivory Coast,Ecuador,1,0
 Sweden,Tunisia,5,1
+# 2026-06-15 (Day 5, ET) — final, double-sourced (ESPN + FOX Sports + FIFA match centre; G/H opener round).
+# Iran-New Zealand kicked off ~21:00 ET 6/15 at SoFi (=01:00 UTC 6/16); finished ~03:00 UTC, before the 06:30 trigger.
+# All FOUR were draws — every model top-pick (the favourite) failed to win. xG still not double-sourceable (FBref/ESPN 403); score-only.
+Spain,Cape Verde,0,0
+Belgium,Egypt,1,1
+Saudi Arabia,Uruguay,1,1
+Iran,New Zealand,2,2

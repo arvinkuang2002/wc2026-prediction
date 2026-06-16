@@ -17,8 +17,13 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 2026-06-14,Ivory Coast,Ecuador,Lincoln Financial Field,0.1559,0.2418,0.6023,3.70,2.85,2.45,H
 2026-06-14,Sweden,Tunisia,Estadio BBVA,0.5132,0.2754,0.2115,1.91,3.40,4.20,H
 # 2026-06-15 Day-5 market lines (decimal 1X2 consensus, fetched 06-15: bet365/DraftKings/ESPN via covers/lineups/sportytrader).
-2026-06-15,Spain,Cape Verde,Mercedes-Benz Stadium,0.9668,0.0279,0.0053,1.10,12.0,32.0,
-2026-06-15,Belgium,Egypt,Lumen Field,0.6653,0.2125,0.1222,1.65,3.90,5.25,
+2026-06-15,Spain,Cape Verde,Mercedes-Benz Stadium,0.9668,0.0279,0.0053,1.10,12.0,32.0,D
+2026-06-15,Belgium,Egypt,Lumen Field,0.6653,0.2125,0.1222,1.65,3.90,5.25,D
 # Saudi-Uruguay re-predicted after applying Uruguay adj -0.15 (de Arrascaeta/Araujo/Gimenez out — see ratings.csv).
-2026-06-15,Saudi Arabia,Uruguay,Hard Rock Stadium,0.0840,0.1860,0.7300,6.25,4.33,1.50,
-2026-06-15,Iran,New Zealand,SoFi Stadium,0.5772,0.2476,0.1752,1.83,3.40,4.75,
+2026-06-15,Saudi Arabia,Uruguay,Hard Rock Stadium,0.0840,0.1860,0.7300,6.25,4.33,1.50,D
+2026-06-15,Iran,New Zealand,SoFi Stadium,0.5772,0.2476,0.1752,1.83,3.40,4.75,D
+# 2026-06-16 Day-6 market lines (decimal 1X2 consensus, fetched 06-16: FanDuel/bet365/DraftKings/CBS via ESPN/oddschecker/covers).
+2026-06-16,France,Senegal,MetLife Stadium,0.6057,0.2405,0.1538,1.46,4.45,6.75,
+2026-06-16,Iraq,Norway,Gillette Stadium,0.0417,0.1199,0.8384,14.0,6.50,1.22,
+2026-06-16,Argentina,Algeria,Arrowhead Stadium,0.7768,0.1593,0.0640,1.40,4.55,8.00,
+2026-06-16,Austria,Jordan,Levi's Stadium,0.6729,0.2091,0.1181,1.33,5.45,8.50,

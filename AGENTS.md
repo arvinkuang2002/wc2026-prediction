@@ -52,34 +52,41 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-15** (see docs/sessions/2026-06-15.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-16** (see docs/sessions/2026-06-16.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Day 4 in (all double-sourced ESPN+FOX+FIFA): Germany 7-1 Curacao, Netherlands
-  2-2 Japan, Ivory Coast 1-0 Ecuador (Amad 90'), Sweden 5-1 Tunisia. Elo updated
-  score-only. P_r32 swings: Sweden 61%→97%, Ivory Coast 71%→98%, Tunisia 24%→4%,
-  Ecuador 97%→87%, Curacao 6%→2%. Champion top 15 stable (Spain 22.1 / Argentina
-  17.7 / France 15.4); biggest champ moves Germany 3.0→4.0 (7-1 rout) and Ecuador
-  2.1→1.1 (lost). Robust edges hold: Argentina +9.7pp, Spain +6.9pp; negatives
-  Brazil −2.9 / Portugal −2.3 / Netherlands −2.1.
-- **Backtest now 10 matches: market still ahead but gap narrowing** (model
-  log-loss 1.234 vs market 1.090, gap 0.144 < yesterday's 0.167). Edge bets 7 ×
-  −3.35u (−48% ROI) — Netherlands draw +2.65u was the FIRST winning bet. On 6/14
-  the model BEAT the market on 2 of 4 (Netherlands, Sweden), lost 2 (Germany
-  marginal, Ivory Coast big). Model-only log-loss recovered to 1.018 (< 1.099
-  coin flip) on Germany 7-1 / Sweden 5-1 routs. Read still "model mildly
-  over-confident," but the mixed 6/14 record weakens the "k definitely too high"
-  case. **n=10 still < 15 — do NOT touch k / run calibration.py until ≥15 outcomes
-  (~06-16/17).**
-- Registered divergence record now **0/2** (USA, Ecuador both lost). Ivory Coast
-  1-0 Ecuador falsified yesterday's headline (model Ecuador 60% vs market 40%).
-- **adj change: Uruguay 0.0 → −0.15** (2026-06-15): de Arrascaeta OUT (collarbone),
-  Araujo (calf) & Gimenez (ankle) doubtful — 1 playmaker + 2 first-choice CBs out
-  vs Saudi Arabia. Single-match availability tweak; champion report.csv is the
-  pre-adj 20k baseline (Uruguay 1.3% champ, <0.2pp impact). Revisit when fit.
-- Next-day headline divergence (6/15, registered, watch only): **Saudi Arabia v
-  Uruguay — model Uruguay 73% vs market 63% (+10pp, post-adj).** All four 6/15
-  divergences are "model more bullish on the favourite" — the exact pattern that
-  has burned it; treat with caution.
+- Day 5 in — **all four were DRAWS** (double-sourced ESPN+FOX+FIFA): Spain 0-0
+  Cape Verde (40yo GK Vozinha heroics; biggest upset so far), Belgium 1-1 Egypt,
+  Saudi Arabia 1-1 Uruguay, Iran 2-2 New Zealand. Every model top-pick (the
+  favourite) failed to win. Elo updated score-only (Spain −24 → 2133 the biggest
+  hit). P_r32 swings: Cape Verde 13%→37%, Saudi Arabia 25%→45%, Egypt 73%→82%;
+  Iran 69%→45%, Uruguay 96%→85%. Champion top 15: **Spain 22.1→20.0 (−2.08, the
+  0-0) and Argentina 17.7→19.6 (+1.94) — now nearly level (0.4pp apart)**;
+  Uruguay 1.3→0.75. Edges: **Argentina now +11.7pp (strongest, widening)**,
+  Spain +4.8pp (weakened by the draw); negatives Brazil −2.8 / Portugal −2.4 /
+  Netherlands −2.0.
+- **Backtest 14 model-vs-market matches: gap widened back out** (model log-loss
+  1.468 vs market 1.259, gap 0.209 > 6/15's 0.144 — Day-5 all-draws dragged it).
+  Edge bets 11 × −7.35u (−67% ROI); Day-5's four bets all lost. Model-only
+  log-loss 1.264 > 1.099 coin-flip; top-pick 6/16 (38%).
+- **calibration.py (n=14) shows textbook over-confidence**: 0.6-0.9 predicted
+  bins realized ~0%, low 0.1-0.2 bin over-realized → points to **k too high**.
+  BUT predictions_log has only **14 outcomes (threshold 15, short by 1)** and the
+  signal is heavily amplified by one extreme variance day (4 straight draws).
+  **k held at 0.38 this run.** Next run (Day-6 results → 18) run calibration.py
+  formally and decide whether to cut k.
+- Registered divergence record now **0/3** (USA lost, Ecuador lost, Uruguay only
+  drew). All three headline divergences were "model more bullish on one side" and
+  all failed.
+- **adj change: Uruguay −0.15 → −0.08** (2026-06-16): Saudi match now played, so
+  the match-specific CB doubts (R. Araujo/Gimenez) are retired; retained penalty
+  reflects only de Arrascaeta's broken collarbone (multi-week, carries forward).
+  Applied to report.csv (Uruguay champ 0.75%). (NB the late equaliser was Maxi
+  Araujo, a winger — different player from the injured CB.)
+- Next-day headline divergence (6/16, registered, watch only): **Argentina v
+  Algeria — model Argentina 78% vs market 67% (+10pp).** Same "more bullish on the
+  favourite" pattern that went 0-for yesterday — treat with caution. Day 6 is more
+  mixed though: France & Austria are the rare cases where the model is LESS
+  confident than the market on the favourite (each −4pp).
 
 Methodology baseline (2026-06-12 bootstrap):
 
