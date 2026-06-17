@@ -29,3 +29,10 @@ Spain,Cape Verde,0,0
 Belgium,Egypt,1,1
 Saudi Arabia,Uruguay,1,1
 Iran,New Zealand,2,2
+# 2026-06-16 (Day 6, ET) — final, double-sourced (ESPN + FIFA match centre + FOX/Al Jazeera/CBS/NBC; I/J opener round).
+# Austria-Jordan kicked off 21:00 PT 6/16 at Levi's (=04:00 UTC 6/17); finished ~06:00 UTC, before the 06:30 trigger (ESPN dates it 6/17).
+# Three favourites won (France/Argentina/Austria) + Norway routed Iraq — first non-draw matchday since Day 4. xG still not double-sourceable (FBref/ESPN 403); score-only.
+France,Senegal,3,1
+Iraq,Norway,1,4
+Argentina,Algeria,3,0
+Austria,Jordan,3,1
