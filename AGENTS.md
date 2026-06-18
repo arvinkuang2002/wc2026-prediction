@@ -52,43 +52,42 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-17** (see docs/sessions/2026-06-17.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-18** (see docs/sessions/2026-06-18.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Day 6 in — **first no-draw matchday since Day 4; model rebounded** (double-sourced
-  ESPN+FIFA+FOX/AlJazeera/CBS): France 3-1 Senegal (Mbappé brace, breaks France
-  scoring record), Iraq 1-4 Norway (Haaland brace), Argentina 3-0 Algeria (**Messi
-  hat-trick, ties Klose's 16 WC goals**), Austria 3-1 Jordan. **All four model
-  top-picks hit.** Elo score-only: France +18.5→2081, Norway +12.3→1926, Argentina
-  +8.5→2124, Austria +24.2→1842 (biggest). Champion top 15: **France 15.78→18.19
-  (+2.41, the 3-1) — biggest mover; Argentina 19.6→19.66 now #1, Spain 20.0→19.12
-  (−0.88, passive) now #2; Norway 1.78→2.27 (+0.49)**. Edges: **Argentina +11.7pp
-  (strongest, stable), France +4.2pp (widened on the rout), Spain +3.9pp (passively
-  narrowed)**; negatives Brazil −3.1 / Portugal −2.3 / Netherlands −2.0 (all stable).
-- **Backtest 18 model-vs-market matches: gap narrowed back in** (model log-loss
-  1.215 vs market 1.057, gap 0.158 < 6/16's 0.209). Model won 2 of Day 6's 4
-  (Iraq-Norway, Argentina-Algeria). Edge bets 15 × −8.73u (−58% ROI, up from −67%;
-  Day-6 Argentina[H]+0.40 & Norway[A]+0.22 cashed). Model-only log-loss **back
-  below coin-flip: 1.067 < 1.099**; top-pick 10/20 (50%).
-- **calibration.py (n=18 ≥ threshold, run formally): still over-confident in high
-  bins** (0.6-1.0 predicted realized 0.40-0.50 < predicted), BUT signal is
-  dominated by two extreme-variance events (Day-5 four draws + Spain 0-0); the
-  clean Day-6 normal matchday had favourites all win. **k held at 0.38** —
-  anchor-based calibration (fav_bias≈0@0.38) not overturned by one week with two
-  high-variance days; bins only 1-5 each. **Forward trigger: if high-bin
-  over-confidence persists after Day 7-8 (→~26 matches) once the Day-5 event no
-  longer dominates, cut k 0.38 → ~0.34 (document in _doc).**
-- Registered divergence record now **1/4**: Day-6 headline **Argentina +11pp (78%
-  vs 67%) HIT** — first win for the "model more bullish on the favourite" pattern
-  after it went 0-for through Day 5 (USA lost, Ecuador lost, Uruguay drew).
+- Day 7 in — **K/L openers, two hits / two upsets** (double-sourced ESPN+FIFA+
+  FOX/NBC/England Football/Outlook): England 4-2 Croatia (Kane brace, Bellingham +
+  Rashford), Uzbekistan 1-3 Colombia (L.Díaz), Portugal 1-1 DR Congo (Ronaldo
+  blank, Wissa equaliser), Ghana 1-0 Panama (Yirenkyi 90+5'). Elo score-only:
+  England +25.8→2050 (biggest gain), Colombia +14.1→1996, **Portugal −21.3→1968**
+  (drew a minnow), Ghana +32.9→1653. Champion top 15: **England 8.80→11.11 (+2.31,
+  biggest mover, edge flips to +1.10pp); Portugal 7.11→5.54 (−1.57, biggest faller,
+  edge −3.89); Colombia 3.33→4.04 (+0.71)**. Argentina passively +0.33→19.99 holds
+  #1. Edges: **Argentina +12.1pp (strongest, stable), France +4.1, Spain +3.8,
+  Colombia +2.1**; negatives Portugal −3.9 (widened) / Brazil −3.3 / Netherlands −2.2.
+- **Backtest 22 model-vs-market matches: gap slightly narrowed** (model log-loss
+  1.182 vs market 1.028, gap 0.154 < 6/17's 0.158). Model better on Colombia +
+  England(≈tie), market better on Portugal + Ghana. Edge bets 18 × −10.33u (−57%
+  ROI; Day-7 Colombia[A]+0.40 cashed, Portugal[H] & Panama[A] lost). Model-only
+  log-loss keeps falling: **1.047 < 1.099**; top-pick 13/24 (54%).
+- **calibration.py (n=22, run formally): still over-confident in high bins**
+  (0.6-0.7 pred 0.636 vs realized 0.40; 0.8-0.9 pred 0.84 vs 0.33; 0.9-1.0 pred
+  0.94 vs 0.50). **k held at 0.38** — n=22 has NOT yet reached the documented ~26
+  trigger, the high bins still include the Day-5 four-draw + Spain 0-0 events plus
+  the fresh Day-7 Portugal draw, and bins are only 2-5 each. **Forward trigger now
+  imminent: if Day-8 (→~26 matches, Day-5 fading) still shows high-bin
+  over-confidence, cut k 0.38 → ~0.34 (document in _doc).**
+- Registered divergence record: "model more bullish on the favourite" now **1/5**
+  (USA lost, Ecuador lost, Uruguay drew, Argentina HIT, **Portugal +11pp drew/MISS**).
+  Altitude-type divergence **Colombia +7pp HIT** (Azteca 2240m, first win for that
+  family). Panama +6pp underdog watch MISSED (Ghana won late).
 - **No adj changes this run.** Uruguay held at −0.08 (de Arrascaeta collarbone,
-  multi-week; source comment restored to ratings.csv after the pandas snapshot
-  stripped it). England's Livramento→Chalobah and Croatia's Modrić cheek doubt
-  both below the confirmed-out + double-source threshold.
-- Next-day headline divergence (6/17, registered, watch only): **Portugal v DR
-  Congo — model Portugal 86% vs market 74% (+11pp).** Same "more bullish on the
-  favourite" pattern (1/4 record). Secondary, opposite-direction watches:
-  **Colombia +7pp** (Azteca 2240m altitude, Colombia altitude_ok=1 vs Uzbekistan 0)
-  and **Panama +6pp / Ghana −7pp** (rare case of model favouring the underdog).
+  source comment restored to ratings.csv after the pandas snapshot stripped it).
+  Canada held at −0.10 (Davies back in training but used cautiously — not a new
+  injury); Mexico's Malagón Achilles already priced (Ochoa in).
+- Next-day headline divergence (6/18, registered, watch only): **Czechia v South
+  Africa — model Czechia 65% vs market 54% (+11.6pp).** Same "more bullish on the
+  favourite" pattern (1/5 record, Portugal just missed). Secondary same-direction:
+  **Switzerland +5pp**. Canada/Mexico ≈ market.
 
 Methodology baseline (2026-06-12 bootstrap):
 

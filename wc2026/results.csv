@@ -36,3 +36,10 @@ France,Senegal,3,1
 Iraq,Norway,1,4
 Argentina,Algeria,3,0
 Austria,Jordan,3,1
+# 2026-06-17 (Day 7, ET) — final, double-sourced (ESPN + FIFA match centre + FOX/NBC/England Football/Outlook; K/L opener round).
+# Ghana-Panama kicked off 12:00 ET 6/17 at BMO; all four finished well before the 06:30 UTC 6/18 trigger.
+# Ghana 1-0 via 95' Yirenkyi (VAVEL had stale 0-0 live header; ESPN+FIFA+Outlook confirm 1-0). xG still not double-sourceable (FBref/ESPN 403); score-only.
+Portugal,DR Congo,1,1
+Uzbekistan,Colombia,1,3
+England,Croatia,4,2
+Ghana,Panama,1,0

@@ -28,7 +28,12 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 2026-06-16,Argentina,Algeria,Arrowhead Stadium,0.7768,0.1593,0.0640,1.40,4.55,8.00,H
 2026-06-16,Austria,Jordan,Levi's Stadium,0.6729,0.2091,0.1181,1.33,5.45,8.50,H
 # 2026-06-17 Day-7 market lines (decimal 1X2 consensus, fetched 06-17: FanDuel/bet365/Sports Interaction/CBS via ESPN/sportytrader/lineups). K/L opener round.
-2026-06-17,Portugal,DR Congo,NRG Stadium,0.8559,0.1075,0.0366,1.28,5.60,11.0,
-2026-06-17,Uzbekistan,Colombia,Estadio Azteca,0.0786,0.1771,0.7443,7.50,4.60,1.40,
-2026-06-17,England,Croatia,AT&T Stadium,0.5409,0.2593,0.1998,1.71,3.75,5.00,
-2026-06-17,Ghana,Panama,BMO Field,0.3717,0.2888,0.3395,2.20,3.40,3.45,
+2026-06-17,Portugal,DR Congo,NRG Stadium,0.8559,0.1075,0.0366,1.28,5.60,11.0,D
+2026-06-17,Uzbekistan,Colombia,Estadio Azteca,0.0786,0.1771,0.7443,7.50,4.60,1.40,A
+2026-06-17,England,Croatia,AT&T Stadium,0.5409,0.2593,0.1998,1.71,3.75,5.00,H
+2026-06-17,Ghana,Panama,BMO Field,0.3717,0.2888,0.3395,2.20,3.40,3.45,H
+# 2026-06-18 Day-8 market lines (decimal 1X2 consensus, fetched 06-18: FanDuel/bet365/DraftKings/CBS via FOX/SportsLine/lineups/covers). A/B MD2 round.
+2026-06-18,Czechia,South Africa,Mercedes-Benz Stadium,0.6547,0.2172,0.1281,1.77,3.70,4.70,
+2026-06-18,Switzerland,Bosnia and Herzegovina,SoFi Stadium,0.6497,0.2194,0.1310,1.58,4.10,5.60,
+2026-06-18,Canada,Qatar,BC Place,0.7560,0.1673,0.0767,1.27,5.75,10.0,
+2026-06-18,Mexico,South Korea,Estadio Akron,0.5147,0.2720,0.2133,1.95,3.30,4.25,
