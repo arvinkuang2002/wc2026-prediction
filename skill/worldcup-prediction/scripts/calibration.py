@@ -19,6 +19,8 @@ OUT_IDX = {"H": 0, "D": 1, "A": 2}
 
 def main(path):
     df = pd.read_csv(path, comment="#")
+    # Skip pending predictions (blank outcome) -- the log holds future matches too.
+    df = df[df["outcome"].isin(OUT_IDX)].reset_index(drop=True)
     P = df[["p_home", "p_draw", "p_away"]].to_numpy()
     y = df["outcome"].map(OUT_IDX).to_numpy()
     onehot = np.eye(3)[y]

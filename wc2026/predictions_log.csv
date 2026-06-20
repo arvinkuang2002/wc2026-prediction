@@ -17,8 +17,34 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 2026-06-14,Ivory Coast,Ecuador,Lincoln Financial Field,0.1559,0.2418,0.6023,3.70,2.85,2.45,H
 2026-06-14,Sweden,Tunisia,Estadio BBVA,0.5132,0.2754,0.2115,1.91,3.40,4.20,H
 # 2026-06-15 Day-5 market lines (decimal 1X2 consensus, fetched 06-15: bet365/DraftKings/ESPN via covers/lineups/sportytrader).
-2026-06-15,Spain,Cape Verde,Mercedes-Benz Stadium,0.9668,0.0279,0.0053,1.10,12.0,32.0,
-2026-06-15,Belgium,Egypt,Lumen Field,0.6653,0.2125,0.1222,1.65,3.90,5.25,
+2026-06-15,Spain,Cape Verde,Mercedes-Benz Stadium,0.9668,0.0279,0.0053,1.10,12.0,32.0,D
+2026-06-15,Belgium,Egypt,Lumen Field,0.6653,0.2125,0.1222,1.65,3.90,5.25,D
 # Saudi-Uruguay re-predicted after applying Uruguay adj -0.15 (de Arrascaeta/Araujo/Gimenez out — see ratings.csv).
-2026-06-15,Saudi Arabia,Uruguay,Hard Rock Stadium,0.0840,0.1860,0.7300,6.25,4.33,1.50,
-2026-06-15,Iran,New Zealand,SoFi Stadium,0.5772,0.2476,0.1752,1.83,3.40,4.75,
+2026-06-15,Saudi Arabia,Uruguay,Hard Rock Stadium,0.0840,0.1860,0.7300,6.25,4.33,1.50,D
+2026-06-15,Iran,New Zealand,SoFi Stadium,0.5772,0.2476,0.1752,1.83,3.40,4.75,D
+# 2026-06-17 Day-7 Group K/L MD1 (last openers). Model k=0.38 incl venue (Azteca alt for Uzb-Col, covered heat for Por/Eng).
+# Market = bet365 1X2 (decimal from American) via covers/oddspedia, fetched 2026-06-17.
+2026-06-17,Portugal,DR Congo,NRG Stadium,0.8540,0.1087,0.0373,1.2857,5.75,10.0,D
+2026-06-17,England,Croatia,AT&T Stadium,0.5401,0.2595,0.2004,1.7246,3.8,4.75,H
+2026-06-17,Ghana,Panama,BMO Field,0.3725,0.2887,0.3388,2.15,3.5,3.3,H
+2026-06-17,Uzbekistan,Colombia,Estadio Azteca,0.0792,0.1779,0.7429,8.5,4.5,1.4,A
+# 2026-06-18 Day-8 Group A/B MD2 (logged retroactively 06-19 w/ outcomes). Model probs from docs/sessions/2026-06-18.md.
+# Market: Czechia (FanDuel/ESPN -125/+250/+360) & Mexico (Polymarket 48/29/24c) are SOURCED; Switzerland/Canada odds APPROX.
+2026-06-18,Czechia,South Africa,Mercedes-Benz Stadium,0.65,0.22,0.13,1.80,3.50,4.60,D
+2026-06-18,Switzerland,Bosnia and Herzegovina,SoFi Stadium,0.65,0.22,0.13,1.55,4.00,6.00,H
+2026-06-18,Canada,Qatar,BC Place,0.76,0.17,0.08,1.30,5.50,9.00,H
+2026-06-18,Mexico,South Korea,Estadio Akron,0.51,0.27,0.21,2.08,3.45,4.17,H
+# 2026-06-19 ET Day-9 Group C/D MD2 (= 北京时间 6/20 slate). Model k=0.38 incl venue (Lumen/Gillette/Linc/Levi's, sea-level).
+# Market: USA/Sco/Bra = Polymarket (user screenshot, ~1% vig); Turkiye = bet365 +100/+230/+300.
+# 2026-06-19 UPDATE: Scotland-Morocco model refreshed for Morocco adj reset -0.05->0 (Aguerd back, see ratings_2026-06-19);
+#   market re-fetched (1X2 moneylines via search): USA -165/+340/+425, Sco +450/+265/-135, Bra -800/+1000/+2200, Tur +105/+240/+320.
+2026-06-19,United States,Australia,Lumen Field,0.5410,0.2590,0.1990,1.61,4.40,5.25,H
+2026-06-19,Scotland,Morocco,Gillette Stadium,0.1750,0.2530,0.5720,5.50,3.65,1.741,A
+2026-06-19,Brazil,Haiti,Lincoln Financial Field,0.8740,0.0970,0.0300,1.125,11.0,23.0,H
+2026-06-19,Turkiye,Paraguay,Levi's Stadium,0.5110,0.2680,0.2210,2.05,3.40,4.20,A
+# 2026-06-20 Day-10 Group E/F MD2. Model k=0.38 incl venue. Market = bet365/consensus decimal (from American, fetched 06-19
+# via sportscasting/oddsshark/rotowire). Tunisia-Japan kicks off ~00:00 ET 6/21 (night game at BBVA Monterrey).
+2026-06-20,Germany,Ivory Coast,BMO Field,0.616,0.233,0.151,1.54,4.60,5.90,
+2026-06-20,Ecuador,Curacao,Arrowhead Stadium,0.867,0.102,0.031,1.11,11.0,23.0,
+2026-06-20,Netherlands,Sweden,NRG Stadium,0.588,0.244,0.168,1.725,3.95,4.90,
+2026-06-20,Tunisia,Japan,Estadio BBVA,0.085,0.186,0.728,7.00,4.10,1.532,

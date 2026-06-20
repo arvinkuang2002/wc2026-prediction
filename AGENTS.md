@@ -52,34 +52,42 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-15** (see docs/sessions/2026-06-15.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-20** (see docs/sessions/2026-06-20.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Day 4 in (all double-sourced ESPN+FOX+FIFA): Germany 7-1 Curacao, Netherlands
-  2-2 Japan, Ivory Coast 1-0 Ecuador (Amad 90'), Sweden 5-1 Tunisia. Elo updated
-  score-only. P_r32 swings: Sweden 61%→97%, Ivory Coast 71%→98%, Tunisia 24%→4%,
-  Ecuador 97%→87%, Curacao 6%→2%. Champion top 15 stable (Spain 22.1 / Argentina
-  17.7 / France 15.4); biggest champ moves Germany 3.0→4.0 (7-1 rout) and Ecuador
-  2.1→1.1 (lost). Robust edges hold: Argentina +9.7pp, Spain +6.9pp; negatives
-  Brazil −2.9 / Portugal −2.3 / Netherlands −2.1.
-- **Backtest now 10 matches: market still ahead but gap narrowing** (model
-  log-loss 1.234 vs market 1.090, gap 0.144 < yesterday's 0.167). Edge bets 7 ×
-  −3.35u (−48% ROI) — Netherlands draw +2.65u was the FIRST winning bet. On 6/14
-  the model BEAT the market on 2 of 4 (Netherlands, Sweden), lost 2 (Germany
-  marginal, Ivory Coast big). Model-only log-loss recovered to 1.018 (< 1.099
-  coin flip) on Germany 7-1 / Sweden 5-1 routs. Read still "model mildly
-  over-confident," but the mixed 6/14 record weakens the "k definitely too high"
-  case. **n=10 still < 15 — do NOT touch k / run calibration.py until ≥15 outcomes
-  (~06-16/17).**
-- Registered divergence record now **0/2** (USA, Ecuador both lost). Ivory Coast
-  1-0 Ecuador falsified yesterday's headline (model Ecuador 60% vs market 40%).
-- **adj change: Uruguay 0.0 → −0.15** (2026-06-15): de Arrascaeta OUT (collarbone),
-  Araujo (calf) & Gimenez (ankle) doubtful — 1 playmaker + 2 first-choice CBs out
-  vs Saudi Arabia. Single-match availability tweak; champion report.csv is the
-  pre-adj 20k baseline (Uruguay 1.3% champ, <0.2pp impact). Revisit when fit.
-- Next-day headline divergence (6/15, registered, watch only): **Saudi Arabia v
-  Uruguay — model Uruguay 73% vs market 63% (+10pp, post-adj).** All four 6/15
-  divergences are "model more bullish on the favourite" — the exact pattern that
-  has burned it; treat with caution.
+- **MD2 underway.** 32 group matches recorded (through Day 9). Day 9 (6/19, Group C/D
+  MD2) double-sourced (CBS + Yahoo + ESPN/FOX): **USA 2-0 Australia**, Scotland 0-1
+  **Morocco**, **Brazil 3-0 Haiti**, **Turkiye 0-1 Paraguay** (upset — Galarza 64s, 10-man
+  Paraguay held). 3/4 model hits; the Turkiye miss was a coin-flip (model 51%, market 48%),
+  normal variance, NOT the minnow hole. Elo score-only.
+- **Minnow over-confidence remains the one systematic hole (4× confirmed).** Cape Verde
+  0-0 Spain, New Zealand 2-2 Iran, DR Congo 1-1 Portugal, Egypt 1-1 Belgium. Calibration
+  06-20: high bins still overconfident (0.8-0.9 realized 0.33, 0.9-1.0 realized 0.50),
+  competitive bins fine. **Diagnosis locked: DO NOT lower k**; fix is the soft minnow Elo
+  floor / tail shrinkage on blowout slates.
+- **Champion race** (model P from 06-20 ratings × 06-20 refreshed odds, conv.8): Argentina
+  20.7, Spain 18.5, France 18.1, England 10.9, Portugal 5.2, Brazil 5.0, Germany 3.9,
+  Colombia 3.6. **6/19 did NOT reshape the top** (mid-tier results only). Edges: Argentina
+  **+11.4pp** (still biggest, robust), Spain +6.4, France +1.4, Colombia +1.9 (positives);
+  Portugal **−2.5** (worst), Netherlands −2.4, Brazil −1.9, Germany −1.7, Morocco −1.4,
+  England −1.0. odds.csv 06-20 = FOX 06-19/20 blended into prior 3-book consensus (top 15);
+  longshot tail 06-12 carryover (flagged).
+- **Backtest (n=26 vs-market / n=32 model-only)**: model LL **1.168** vs market **1.030**
+  (gap narrowed to **0.138** from 0.191 — model beat market on Scotland-Morocco & Brazil-Haiti);
+  top-pick 50% each; model-only LL **0.951** (< 1.099), top-pick **59%**. Edge-bet P&L **20
+  bets −10.02u / −50%** (only real winner still Netherlands draw +2.65u).
+- ratings.csv updated in place (8 Elo: USA+40/Paraguay+31/Turkiye−31/Morocco+15/Brazil+6…,
+  comments+adj kept); snapshot ratings_2026-06-20.csv. **report.csv = 06-20 baseline (06-20
+  ratings × 06-20 odds)**; report_2026-06-20 archived, report_2026-06-19 kept.
+- **Next four predicted (6/20 Day 10, Group E/F MD2)**: Germany 62% v Ivory Coast (BMO, ≈market),
+  **Ecuador 87%** v Curacao (Arrowhead, +6.7pp but in the overconfidence bin → low conviction),
+  Netherlands 59% v Sweden (NRG, +3pp), **Tunisia v Japan 9/19/73** (Est. BBVA — model loves
+  **Japan 73% vs market ~60%, +12.8pp, slate's biggest gap**, but flagged: favourite-vs-weak-side,
+  the known hole + odds spread). All four pre-logged; outcomes pending.
+- **adj state**: Morocco reset to 0 (Aguerd back, done 06-19). Still live: Canada −0.10
+  (Bombito season-ending), Uruguay −0.15 (de Arrascaeta), Brazil −0.12, Netherlands −0.12,
+  Germany −0.05, England −0.03, Argentina −0.03, France −0.02, Spain −0.05.
+- **Next slate (6/21 Day 11, Group G/H MD2)** to predict: Belgium/Iran/Egypt/New Zealand (G),
+  Spain/Uruguay/Saudi Arabia/Cape Verde (H) — Spain's edge will hinge on its MD2 result.
 
 Methodology baseline (2026-06-12 bootstrap):
 
@@ -145,6 +153,15 @@ python3 wc2026/review_checks.py
 7. Log every pre-match prediction to `wc2026/predictions_log.csv`
    (`p_home,p_draw,p_away,outcome`) and run `calibration.py` once 15+ matches
    accumulate; only then consider re-tuning k.
+8. **Re-fetch market data before every backtest / model-vs-market run.** Any
+   time you compute `edge` or compare the model against the market (daily
+   report's "模型vs市场", champion-edge table, single-match value calls),
+   first refresh the relevant odds — champion outright → `wc2026/odds.csv`,
+   plus the 1X2 lines for the matches in scope — and re-stamp the file's `#`
+   header with the new fetch date. Never run the comparison against odds from a
+   prior day. If a live fetch genuinely isn't possible, do NOT silently reuse
+   stale numbers: label them stale with their fetch date in the output and flag
+   that the edge is provisional.
 
 ## Environment
 

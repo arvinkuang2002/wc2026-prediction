@@ -1,0 +1,12 @@
+# Day 5 (2026-06-15 ET) + Day 6 (2026-06-16 ET) — double-sourced (ESPN recap + Olympics.com + Yahoo/SBS/NBC).
+# Day 5: all four DRAWS (first all-draw day in WC history). Day 6: France/Norway/Argentina/Austria all won (Messi hat-trick vs Algeria).
+# xG still not double-sourceable (FBref/ESPN 403 persist) -> recorded score-only, consistent with Days 1-4.
+home,away,home_goals,away_goals
+Spain,Cape Verde,0,0
+Belgium,Egypt,1,1
+Saudi Arabia,Uruguay,1,1
+Iran,New Zealand,2,2
+France,Senegal,3,1
+Norway,Iraq,4,1
+Argentina,Algeria,3,0
+Austria,Jordan,3,1

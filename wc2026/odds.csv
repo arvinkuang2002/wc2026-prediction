@@ -1,29 +1,32 @@
-# Champion (outright winner) odds — consensus of 3 books, fetched 2026-06-12. Decimal odds.
-# Book1 = bet365 (fractional, ~10-11 Jun). Book2 = Kalshi via covers.com. Book3 = US sportsbook full-48 list (Yahoo/CBS).
-# Value = mean of available books per team. simulate.py strips the overround across the full 48-team field.
-# Top of market: Spain ~5.75, France ~6.24 (Spain narrow favourite, ~17% implied pre-strip).
+# Champion (outright winner) odds — consensus refreshed 2026-06-20 (per AGENTS.md conv. 8: re-fetch before backtest). Decimal odds.
+# 06-20 refresh: FOX Sports outright board (American, "as of 6-19/20", via foxsports.com world-cup-2026-champion-odds story) blended
+#   (simple mean) into the prior 06-18/19 3-book consensus for the 13 teams FOX quoted. Other teams + longshot tail = 06-18/19 / 06-12 carryover.
+# simulate.py strips the overround across the full 48-team field.
+# Market move 06-18->06-20: Morocco 44.0->39.0 (won 1-0 Scotland, 4 pts), USA 36.9->35.4 (2-0 Australia), Spain 7.47->6.98 (firmed),
+#   Brazil 12.57->12.28 (3-0 Haiti), Germany 16.1->15.1, Netherlands 19.9->18.9. France still clear favourite (~5.05). Turkiye/Paraguay tail not requoted.
 team,champion_odds_decimal
-Spain,5.75
-France,6.24
-England,8.75
-Portugal,9.28
-Argentina,11.04
-Brazil,11.08
-Germany,16.43
-Netherlands,20.31
-Norway,37.0
-Belgium,38.74
-Colombia,45.5
-Morocco,51.75
-Mexico,55.24
-Japan,54.91
-United States,56.75
-Senegal,101.0
-Uruguay,67.0
-Turkiye,80.0
+France,5.05
+Spain,6.98
+England,7.13
+Argentina,9.02
+Portugal,10.90
+Brazil,12.28
+Germany,15.06
+Netherlands,18.94
+United States,35.43
+Norway,34.01
+Morocco,39.00
+Belgium,47.40
+Colombia,47.30
+Mexico,55.45
+Japan,52.91
+Switzerland,66.00
+Uruguay,81.00
+Senegal,126.0
+Ecuador,151.0
+Turkiye,151.0
+# --- below: 06-12 carryover (NOT requoted 06-18/20), longshot tail ---
 Croatia,81.0
-Ecuador,81.0
-Switzerland,100.0
 Sweden,101.0
 Austria,151.0
 Canada,151.0
