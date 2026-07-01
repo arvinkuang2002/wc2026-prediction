@@ -22,6 +22,11 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 # Saudi-Uruguay re-predicted after applying Uruguay adj -0.15 (de Arrascaeta/Araujo/Gimenez out — see ratings.csv).
 2026-06-15,Saudi Arabia,Uruguay,Hard Rock Stadium,0.0840,0.1860,0.7300,6.25,4.33,1.50,D
 2026-06-15,Iran,New Zealand,SoFi Stadium,0.5772,0.2476,0.1752,1.83,3.40,4.75,D
+# 2026-06-16 Day-5/6 (merged from origin/main 06-16 commit ea48b08 — these 4 were only on canonical main; k=0.38-era).
+2026-06-16,Argentina,Algeria,Arrowhead Stadium,0.7768,0.1593,0.0640,1.40,4.55,8.00,H
+2026-06-16,Austria,Jordan,Levi's Stadium,0.6729,0.2091,0.1181,1.33,5.45,8.50,H
+2026-06-16,France,Senegal,MetLife Stadium,0.6057,0.2405,0.1538,1.46,4.45,6.75,H
+2026-06-16,Iraq,Norway,Gillette Stadium,0.0417,0.1199,0.8384,14.0,6.50,1.22,A
 # 2026-06-17 Day-7 Group K/L MD1 (last openers). Model k=0.38 incl venue (Azteca alt for Uzb-Col, covered heat for Por/Eng).
 # Market = bet365 1X2 (decimal from American) via covers/oddspedia, fetched 2026-06-17.
 2026-06-17,Portugal,DR Congo,NRG Stadium,0.8540,0.1087,0.0373,1.2857,5.75,10.0,D

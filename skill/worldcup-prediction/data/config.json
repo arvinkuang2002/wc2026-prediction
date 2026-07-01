@@ -7,10 +7,10 @@
   },
   "goals": {
     "base": 1.3,
-    "k": 0.38,
+    "k": 0.34,
     "rho": -0.1,
     "max_goals": 10,
-    "_doc": "lambda_A = base*exp(k*(S_A-S_B)), lambda_B symmetric. base=avg goals per team per WC match. k controls strength sensitivity. rho = Dixon-Coles low-score correlation. k calibrated 2026-06-12 from 0.30->0.38 against 5 group-match 1X2 odds (fav_bias -0.046 -> -0.001, MAE -35%); see wc2026/calibrate_k.py."
+    "_doc": "lambda_A = base*exp(k*(S_A-S_B)), lambda_B symmetric. base=avg goals per team per WC match. k controls strength sensitivity. rho = Dixon-Coles low-score correlation. k calibrated 2026-06-12 from 0.30->0.38 against 5 group-match 1X2 odds (fav_bias -0.046 -> -0.001, MAE -35%); see wc2026/calibrate_k.py. k RECALIBRATED 2026-06-19 0.38->0.34: at n=26 logged matches calibration.py showed a consistent overconfidence signature (predictions >~0.55 realize lower, <~0.5 realize higher; model log-loss 1.112 slightly worse than uniform 1.099), and an empirical k-sweep re-predicting all 28 played matches showed monotonically lower log-loss as k falls (0.38=0.999, 0.34=0.978, 0.30=0.965). This was the pre-registered Day-8 forward trigger (docs/sessions/2026-06-18.md). Stepped one measured notch to 0.34 (NOT to the 0.30 sweep-optimum) to avoid overfitting the unusually draw-heavy opening fortnight and to stay anchored to the original market calibration. Revisit as sample grows."
   },
   "context": {
     "crowd_elo": 60,

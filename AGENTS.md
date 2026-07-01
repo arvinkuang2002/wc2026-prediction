@@ -28,7 +28,7 @@ AGENTS.md                    # this file (CLAUDE.md / GEMINI.md symlink here)
 requirements.txt             # numpy + pandas — the only deps
 skill/worldcup-prediction/   # the engine (canonical copy — see note below)
   ├── SKILL.md               # operating manual — READ FIRST
-  ├── data/                  # groups/venues/bracket/config (bracket VERIFIED official 2026-06-12; config k CALIBRATED 0.38)
+  ├── data/                  # groups/venues/bracket/config (bracket VERIFIED official 2026-06-12; config k RECALIBRATED 0.38→0.34 on 2026-06-19; NOTE: this branch's 06-22~30 provisional predictions were computed at k=0.38 pre-merge — flagged for re-run at 0.34)
   ├── scripts/               # model.py / simulate.py / update_ratings.py / calibration.py (network-free, deterministic)
   └── references/            # factor-framework / data-sources / format-2026 / modeling
 wc2026/                      # working state (live data + outputs)
@@ -53,6 +53,8 @@ as the single source of truth.
 ## Current state (agents: update this section when it materially changes)
 
 As of **2026-06-24** (see docs/sessions/2026-06-24.md; the 06-12 bootstrap below remains the methodology baseline):
+
+> ⚠️ **k divergence note (merge 2026-07-01):** canonical `config.json` was RECALIBRATED **0.38→0.34 on 2026-06-19** (origin/main commit ded5042). This Current-state narrative and ALL 06-22~30 provisional R32 work on this branch were computed at **k=0.38**, and the R32 ratings snapshot is single-source. Both are flagged — re-run against k=0.34 + double-sourced results before treating any 06-22~30 edge as canonical. See docs/sessions/2026-06-30.md.
 
 - **MD2 done; MD3 begun. 48 group matches recorded (through Day 13).** Day 13 (6/23, K/L MD2): **Portugal 5-0
   Uzbekistan** (Ronaldo brace), **Colombia 1-0 DR Congo** (+16pp edge cashed but only 1-0, DRC nearly held again),

@@ -1,16 +1,14 @@
 team,elo,mv_meur,adj,keeper,crowd,altitude_ok
-Mexico,1882.764261907636,195.0,0.0,0.3,1.0,1
-South Korea,1805.2156523811784,143.0,0.0,0.0,0.2,0
-South Africa,1492.235738092364,46.0,0.0,0.0,0.1,1
-Czechia,1709.7843476188216,190.0,0.0,0.0,0.1,0
-Canada,1790.7486631500915,205.0,-0.1,0.0,0.8,0
-Switzerland,1872.15738674596,335.0,0.0,0.2,0.1,0
-Qatar,1568.84261325404,20.0,0.0,0.0,0.1,0
-Bosnia and Herzegovina,1594.2513368499085,150.0,0.0,0.0,0.2,0
+Mexico,1902.275046244063,195.0,0.0,0.3,1.0,1
+South Korea,1785.7048680447513,143.0,0.0,0.0,0.2,0
+South Africa,1506.120715950501,46.0,0.0,0.0,0.1,1
+Czechia,1695.8993697606845,190.0,0.0,0.0,0.1,0
+Canada,1813.910543171178,205.0,-0.1,0.0,0.8,0
+Switzerland,1886.8587644549216,335.0,0.0,0.2,0.1,0
+Qatar,1545.6807332329536,20.0,0.0,0.0,0.1,0
+Bosnia and Herzegovina,1579.5499591409468,150.0,0.0,0.0,0.2,0
 Brazil,1978.8182738996336,915.0,-0.12,0.8,0.5,0
-# Morocco adj reset -0.05 -> 0.0 (2026-06-19): the -0.05 was Aguerd missing the MD1 opener vs Brazil;
-# he is available again for MD2 vs Scotland, so the injury adj no longer applies (per 06-18 cleanup note).
-Morocco,1818.1817261003664,490.0,0.0,0.3,0.2,0
+Morocco,1818.1817261003664,490.0,-0.05,0.3,0.2,0
 Scotland,1663.3296149964417,177.0,0.0,0.0,0.1,0
 Haiti,1531.6703850035583,56.0,0.0,0.0,0.4,0
 United States,1801.3634632732148,380.0,0.0,0.2,1.0,0
@@ -30,10 +28,7 @@ Iran,1739.3631159181732,33.0,0.0,0.0,0.2,0
 Egypt,1673.7290957518114,135.0,0.0,0.0,0.1,0
 New Zealand,1515.6368840818268,35.0,0.0,0.0,0.1,0
 Spain,2133.113496801166,1265.0,-0.05,0.3,0.3,0
-# Uruguay adj -0.15 (2026-06-15, sources: Sports Mole / ESPN / VAVEL team news): de Arrascaeta OUT (broken collarbone,
-# primary creator), Araujo (calf) & Gimenez (ankle/discomfort) both doubtful/out — 1 playmaker + 2 first-choice CBs missing
-# vs Saudi Arabia. New tournament-time news not in season Elo; magnitude within |adj|<=0.30. Revisit when squad fitness clears.
-Uruguay,1876.2758206247645,405.0,-0.15,0.2,0.4,0
+Uruguay,1876.2758206247645,405.0,-0.08,0.2,0.4,0
 Saudi Arabia,1650.7241793752355,37.0,0.0,0.0,0.1,0
 Cape Verde,1523.886503198834,56.0,0.0,0.0,0.1,0
 France,2081.4960441660787,1530.0,-0.02,0.3,0.2,0
@@ -41,7 +36,7 @@ Senegal,1850.503955833921,475.0,0.0,0.3,0.2,0
 Norway,1926.331987292041,600.0,0.0,0.0,0.1,0
 Iraq,1587.668012707959,21.0,0.0,0.0,0.2,0
 Argentina,2123.5125220015043,820.0,-0.03,0.8,0.6,0
-Austria,1842.1829564936177,273.0,0.0,0.0,0.1,0
+Austria,1842.1829564936168,273.0,0.0,0.0,0.1,0
 Algeria,1719.4874779984957,260.0,0.0,0.0,0.2,0
 Jordan,1664.8170435063826,20.0,0.0,0.0,0.1,0
 Portugal,1967.6990476356368,1020.0,0.0,0.3,0.3,0
