@@ -44,7 +44,70 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 2026-06-19,Turkiye,Paraguay,Levi's Stadium,0.5110,0.2680,0.2210,2.05,3.40,4.20,A
 # 2026-06-20 Day-10 Group E/F MD2. Model k=0.38 incl venue. Market = bet365/consensus decimal (from American, fetched 06-19
 # via sportscasting/oddsshark/rotowire). Tunisia-Japan kicks off ~00:00 ET 6/21 (night game at BBVA Monterrey).
-2026-06-20,Germany,Ivory Coast,BMO Field,0.616,0.233,0.151,1.54,4.60,5.90,
-2026-06-20,Ecuador,Curacao,Arrowhead Stadium,0.867,0.102,0.031,1.11,11.0,23.0,
-2026-06-20,Netherlands,Sweden,NRG Stadium,0.588,0.244,0.168,1.725,3.95,4.90,
-2026-06-20,Tunisia,Japan,Estadio BBVA,0.085,0.186,0.728,7.00,4.10,1.532,
+# Outcomes filled 2026-06-22: GER 2-1 CIV (H ✓), ECU 0-0 CUR (D ✗ — model 87% H, minnow hole #5),
+# NED 5-1 SWE (H ✓), Japan 4-0 Tunisia => Tunisia(home) lost => A ✓ (model loved Japan 73%, +12.8pp vs market — model beat market).
+2026-06-20,Germany,Ivory Coast,BMO Field,0.616,0.233,0.151,1.54,4.60,5.90,H
+2026-06-20,Ecuador,Curacao,Arrowhead Stadium,0.867,0.102,0.031,1.11,11.0,23.0,D
+2026-06-20,Netherlands,Sweden,NRG Stadium,0.588,0.244,0.168,1.725,3.95,4.90,H
+2026-06-20,Tunisia,Japan,Estadio BBVA,0.085,0.186,0.728,7.00,4.10,1.532,A
+# 2026-06-22 Day-12 Group I/J MD2. Model k=0.38 incl venue (all sea-level US sites; AT&T covered). Market = 1X2 (decimal from
+# fractional consensus, fetched 06-22 via oddschecker/Sky Sports). France/Argentina adj (-0.02/-0.03) still in ratings; no new injuries.
+# 2026-06-22 outcomes filled 06-23: France 3-0 Iraq (H ✓), Norway 3-2 Senegal (H ✓ — model's coin-flip 42.5% top-pick landed),
+# Argentina 2-0 Austria (H ✓ — +7pp edge cashed, Messi brace), Jordan 1-2 Algeria => A ✓. Model 4/4 top-picks; favourites all held.
+2026-06-22,France,Iraq,Lincoln Financial Field,0.949,0.042,0.009,1.0625,12.0,29.0,H
+2026-06-22,Norway,Senegal,MetLife Stadium,0.425,0.289,0.286,2.30,3.60,3.20,H
+2026-06-22,Argentina,Austria,AT&T Stadium,0.715,0.189,0.096,1.48,4.20,7.50,H
+2026-06-22,Jordan,Algeria,Levi's Stadium,0.152,0.234,0.614,6.25,4.20,1.615,A
+# 2026-06-23 Day-13 Group K/L MD2. Model k=0.38 incl venue (Colombia-DRC at Estadio Akron Guadalajara ALTITUDE -> Colombia altitude_ok=1;
+# others sea-level). Market = 3-way moneyline (decimal from American, fetched 06-23 via FanDuel/CBS/SportsInteraction/covers). adj carried;
+# no new injury news surfaced in previews. NOTE: Colombia 79.4% = +16pp edge but DR Congo already held Portugal 1-1 -> minnow-hole danger zone.
+# 2026-06-23 outcomes filled 06-24: Portugal 5-0 Uzbekistan (H ✓), Colombia 1-0 DR Congo (H ✓ — +16pp edge cashed but only 1-0, DRC nearly held),
+# England 0-0 Ghana (D ✗ — model 80.3% H -> MINNOW OVER-CONFIDENCE HOLE again), Panama 0-1 Croatia => A ✓. Model 3/4 top-picks.
+2026-06-23,Portugal,Uzbekistan,NRG Stadium,0.785,0.151,0.064,1.1905,7.00,16.00,H
+2026-06-23,Colombia,DR Congo,Estadio Akron,0.794,0.148,0.058,1.5128,4.20,7.00,H
+2026-06-23,England,Ghana,Gillette Stadium,0.803,0.142,0.055,1.2222,7.00,15.00,D
+2026-06-23,Panama,Croatia,BMO Field,0.116,0.207,0.677,7.00,4.10,1.50,A
+# 2026-06-24 Day-14 Group A/B MD3 (final group games). Model k=0.38 incl venue (Czechia-Mexico at Estadio Azteca ALTITUDE 2240m -> Mexico
+# altitude_ok=1/crowd 1.0 = de-facto host; Switzerland-Canada at BC Place -> Canada crowd 0.8 de-facto host). Market = 3-way moneyline (decimal
+# from American consensus, fetched 06-24 via ESPN/FanDuel/bet365/SportsInteraction/covers). CAVEAT: MD3 standings context (Mexico already won
+# Group A -> rotation risk; Bosnia/Qatar a draw eliminates both) is NOT in the Elo+MV model -> discount the double-digit edges accordingly.
+2026-06-24,Czechia,Mexico,Estadio Azteca,0.151,0.243,0.606,3.70,3.60,1.98,A
+2026-06-24,South Africa,South Korea,Estadio BBVA,0.098,0.200,0.701,5.25,3.80,1.649,H
+2026-06-24,Switzerland,Canada,BC Place,0.426,0.284,0.290,2.30,3.14,3.31,H
+2026-06-24,Bosnia and Herzegovina,Qatar,Lumen Field,0.545,0.258,0.197,1.42,5.00,6.75,H
+# 2026-06-24 Group C MD3 (added 06-24 — initial pass missed Group C; 6/24 is a 6-match/3-group day A+B+C). Venues: Hard Rock Miami (heat,
+# uncovered), Mercedes-Benz Atlanta (covered). CAVEAT: Brazil already top Group C w/ 4pts -> rotation/no-chase risk (market prices it). Market = 3-way moneyline 06-24.
+2026-06-24,Scotland,Brazil,Hard Rock Stadium,0.075,0.175,0.750,8.00,5.00,1.3636,A
+2026-06-24,Morocco,Haiti,Mercedes-Benz Stadium,0.760,0.165,0.075,1.1818,7.00,15.00,H
+# 2026-06-26 Day-16 Group G/H/I MD3 scenario overlay. These probabilities are NOT the raw Elo+MV base:
+# temporary per-match adj/tempo layer for standings incentives, draw-safety, rotation, and minnow-tail caution.
+# Market odds intentionally blank: this is not a model-vs-market/value run.
+2026-06-26,Norway,France,Gillette Stadium,0.209,0.293,0.498,,,,A
+2026-06-26,Senegal,Iraq,BMO Field,0.808,0.134,0.057,,,,H
+2026-06-26,Egypt,Iran,Lumen Field,0.394,0.301,0.305,,,,D
+2026-06-26,New Zealand,Belgium,BC Place,0.037,0.104,0.859,,,,A
+2026-06-26,Cape Verde,Saudi Arabia,NRG Stadium,0.306,0.299,0.395,,,,D
+2026-06-26,Uruguay,Spain,Estadio Akron,0.123,0.240,0.638,,,,A
+# 2026-06-29/30 Round of 32 provisional predictions.
+# Based on provisional single-source MD3 Elo update file wc2026/ratings_r32_2026-06-29_provisional.csv,
+# plus venue context, knockout rest differential, and ET/penalty advancement model. Market odds intentionally blank: incomplete live market coverage.
+2026-06-29,Brazil,Japan,NRG Stadium,0.533,0.262,0.206,,,,
+2026-06-29,Germany,Paraguay,Gillette Stadium,0.568,0.254,0.178,,,,
+2026-06-29,Netherlands,Morocco,Estadio BBVA,0.443,0.291,0.266,,,,
+2026-06-30,Ivory Coast,Norway,AT&T Stadium,0.206,0.262,0.533,,,,
+
+# 2026-06-30/07-02 R32 remaining fixtures (provisional). Basis: ratings_r32_2026-06-29_provisional.csv (single-source MD3).
+# Pairings reconstructed from group standings; T3=Ecuador CONFIRMED (Mexico-Ecuador). Market blank (mixed live coverage). Dates approximate — R32 calendar not in repo.
+2026-06-30,South Africa,Canada,SoFi Stadium,0.102,0.194,0.704,,,,
+2026-07-01,France,Sweden,MetLife Stadium,0.781,0.155,0.064,,,,
+2026-07-01,Mexico,Ecuador,Estadio Azteca,0.348,0.289,0.363,,,,
+2026-07-01,England,DR Congo,Mercedes-Benz Stadium,0.842,0.117,0.042,,,,
+2026-07-01,United States,Bosnia and Herzegovina,Levi's Stadium,0.654,0.218,0.129,,,,
+2026-07-02,Portugal,Croatia,BMO Field,0.505,0.269,0.226,,,,
+2026-07-02,Spain,Austria,SoFi Stadium,0.744,0.174,0.082,,,,
+2026-07-02,Argentina,Cape Verde,Hard Rock Stadium,0.940,0.050,0.011,,,,
+2026-07-02,Colombia,Ghana,Arrowhead Stadium,0.685,0.209,0.106,,,,
+2026-07-02,Australia,Egypt,AT&T Stadium,0.380,0.288,0.331,,,,
+# 2026-07-02 R32 M82/M85 — third-place opponents CONFIRMED (user 06-30): T6=Senegal(Belgium), T7=Algeria(Switzerland). Provisional single-source Elo, market blank.
+2026-07-02,Belgium,Senegal,Lumen Field,0.381,0.288,0.331,,,,
+2026-07-02,Switzerland,Algeria,BC Place,0.486,0.274,0.240,,,,

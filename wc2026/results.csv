@@ -50,3 +50,33 @@ United States,Australia,2,0
 Scotland,Morocco,0,1
 Brazil,Haiti,3,0
 Turkiye,Paraguay,0,1
+# 2026-06-20 (Day 10, ET) Group E/F MD2 — final, double-sourced (ESPN scoreboard + Olympics.com/Yahoo recaps; fetched 06-22).
+# Germany 2-1 Ivory Coast (Undav 90+4 winner — GER clinch knockout, first since 2014); Ecuador 0-0 Curacao (Eloy Room 15 saves,
+# WC record — minnow over-confidence hole strikes a 5th time, model had ECU 87%); Netherlands 5-1 Sweden; Japan 4-0 Tunisia.
+Germany,Ivory Coast,2,1
+Ecuador,Curacao,0,0
+Netherlands,Sweden,5,1
+Tunisia,Japan,0,4
+# 2026-06-21 (Day 11, ET) Group G/H MD2 — final, double-sourced (ESPN scoreboard + Olympics.com/Yahoo/SBS/GMA; fetched 06-22).
+# NOT pre-registered (no live session 6/21) -> excluded from model-vs-market scoreboard, included in model-only calibration.
+# Belgium 0-0 Iran (BEL down to 10); Egypt 3-1 New Zealand (Salah); Spain 4-0 Saudi Arabia (Yamal+Oyarzabal brace);
+# Uruguay 2-2 Cape Verde (Cape Verde 2 draws vs Spain & Uruguay — another minnow holding a favourite).
+Belgium,Iran,0,0
+Egypt,New Zealand,3,1
+Spain,Saudi Arabia,4,0
+Uruguay,Cape Verde,2,2
+# 2026-06-22 (Day 12, ET) Group I/J MD2 — final, double-sourced (ESPN scoreboard + FIFA match centre/FOX/Yahoo/NBC; fetched 06-23).
+# France 3-0 Iraq (Mbappe brace, Dembele; France clinch R32); Norway 3-2 Senegal (Haaland brace; Norway clinch, Senegal in trouble);
+# Argentina 2-0 Austria (Messi brace 38'/90+5' -> all-time WC top scorer 18; Argentina clinch); Algeria 2-1 Jordan (Jordan out).
+# All four favourites held -> no minnow upset this slate (first clean favourite slate in a while).
+France,Iraq,3,0
+Norway,Senegal,3,2
+Argentina,Austria,2,0
+Jordan,Algeria,1,2
+# 2026-06-23 (Day 13, ET) Group K/L MD2 — final, double-sourced (ESPN/Wikipedia + Yahoo/NBC live; fetched 06-24).
+# Portugal 5-0 Uzbekistan (Ronaldo brace); Colombia 1-0 DR Congo (narrow win at Akron altitude); England 0-0 Ghana (minnow hole — model 80% H);
+# Panama 0-1 Croatia (Budimir). England & Croatia advance from L; Portugal & Colombia from K.
+Portugal,Uzbekistan,5,0
+Colombia,DR Congo,1,0
+England,Ghana,0,0
+Panama,Croatia,0,1

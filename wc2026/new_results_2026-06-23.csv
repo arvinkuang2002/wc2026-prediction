@@ -1,0 +1,8 @@
+# 2026-06-23 (Day 13, ET) Group K/L MD2 — final, double-sourced (ESPN/Wikipedia + Yahoo/NBC live; fetched 06-24).
+# Portugal 5-0 Uzbekistan (Ronaldo brace; Portugal top group); Colombia 1-0 DR Congo (narrow win at altitude Akron — DRC nearly held again);
+# England 0-0 Ghana (MINNOW HOLE strikes again — model had England 80%); Panama 0-1 Croatia (Budimir; Croatia & England advance, both K/L deciders alive).
+home,away,home_goals,away_goals
+Portugal,Uzbekistan,5,0
+Colombia,DR Congo,1,0
+England,Ghana,0,0
+Panama,Croatia,0,1

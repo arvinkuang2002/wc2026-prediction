@@ -52,42 +52,38 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-20** (see docs/sessions/2026-06-20.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-24** (see docs/sessions/2026-06-24.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- **MD2 underway.** 32 group matches recorded (through Day 9). Day 9 (6/19, Group C/D
-  MD2) double-sourced (CBS + Yahoo + ESPN/FOX): **USA 2-0 Australia**, Scotland 0-1
-  **Morocco**, **Brazil 3-0 Haiti**, **Turkiye 0-1 Paraguay** (upset — Galarza 64s, 10-man
-  Paraguay held). 3/4 model hits; the Turkiye miss was a coin-flip (model 51%, market 48%),
-  normal variance, NOT the minnow hole. Elo score-only.
-- **Minnow over-confidence remains the one systematic hole (4× confirmed).** Cape Verde
-  0-0 Spain, New Zealand 2-2 Iran, DR Congo 1-1 Portugal, Egypt 1-1 Belgium. Calibration
-  06-20: high bins still overconfident (0.8-0.9 realized 0.33, 0.9-1.0 realized 0.50),
-  competitive bins fine. **Diagnosis locked: DO NOT lower k**; fix is the soft minnow Elo
-  floor / tail shrinkage on blowout slates.
-- **Champion race** (model P from 06-20 ratings × 06-20 refreshed odds, conv.8): Argentina
-  20.7, Spain 18.5, France 18.1, England 10.9, Portugal 5.2, Brazil 5.0, Germany 3.9,
-  Colombia 3.6. **6/19 did NOT reshape the top** (mid-tier results only). Edges: Argentina
-  **+11.4pp** (still biggest, robust), Spain +6.4, France +1.4, Colombia +1.9 (positives);
-  Portugal **−2.5** (worst), Netherlands −2.4, Brazil −1.9, Germany −1.7, Morocco −1.4,
-  England −1.0. odds.csv 06-20 = FOX 06-19/20 blended into prior 3-book consensus (top 15);
-  longshot tail 06-12 carryover (flagged).
-- **Backtest (n=26 vs-market / n=32 model-only)**: model LL **1.168** vs market **1.030**
-  (gap narrowed to **0.138** from 0.191 — model beat market on Scotland-Morocco & Brazil-Haiti);
-  top-pick 50% each; model-only LL **0.951** (< 1.099), top-pick **59%**. Edge-bet P&L **20
-  bets −10.02u / −50%** (only real winner still Netherlands draw +2.65u).
-- ratings.csv updated in place (8 Elo: USA+40/Paraguay+31/Turkiye−31/Morocco+15/Brazil+6…,
-  comments+adj kept); snapshot ratings_2026-06-20.csv. **report.csv = 06-20 baseline (06-20
-  ratings × 06-20 odds)**; report_2026-06-20 archived, report_2026-06-19 kept.
-- **Next four predicted (6/20 Day 10, Group E/F MD2)**: Germany 62% v Ivory Coast (BMO, ≈market),
-  **Ecuador 87%** v Curacao (Arrowhead, +6.7pp but in the overconfidence bin → low conviction),
-  Netherlands 59% v Sweden (NRG, +3pp), **Tunisia v Japan 9/19/73** (Est. BBVA — model loves
-  **Japan 73% vs market ~60%, +12.8pp, slate's biggest gap**, but flagged: favourite-vs-weak-side,
-  the known hole + odds spread). All four pre-logged; outcomes pending.
-- **adj state**: Morocco reset to 0 (Aguerd back, done 06-19). Still live: Canada −0.10
-  (Bombito season-ending), Uruguay −0.15 (de Arrascaeta), Brazil −0.12, Netherlands −0.12,
-  Germany −0.05, England −0.03, Argentina −0.03, France −0.02, Spain −0.05.
-- **Next slate (6/21 Day 11, Group G/H MD2)** to predict: Belgium/Iran/Egypt/New Zealand (G),
-  Spain/Uruguay/Saudi Arabia/Cape Verde (H) — Spain's edge will hinge on its MD2 result.
+- **MD2 done; MD3 begun. 48 group matches recorded (through Day 13).** Day 13 (6/23, K/L MD2): **Portugal 5-0
+  Uzbekistan** (Ronaldo brace), **Colombia 1-0 DR Congo** (+16pp edge cashed but only 1-0, DRC nearly held again),
+  **England 0-0 Ghana** (model 80.3% H → **minnow hole #6**), **Panama 0-1 Croatia** (Budimir). Model **3/4 top-picks**,
+  still beat market LL 0.704 vs 0.776 (won even England 0-0 on LL). (Day 12 6/22 I/J: France 3-0 Iraq, Norway 3-2 Senegal,
+  Argentina 2-0 Austria [Messi → all-time WC top scorer; +7pp edge cashed], Algeria 2-1 Jordan — model 4/4.) Elo score-only.
+- **Minnow over-confidence is THE systematic hole (6× confirmed).** Cape Verde 0-0 Spain, NZ 2-2 Iran, DR Congo 1-1
+  Portugal, Egypt 1-1 Belgium, Ecuador 0-0 Curacao, **England 0-0 Ghana**. Calibration 06-24 (n=38): **0.8-0.9 bin
+  realizes 0.20** (predicted 0.846 — the hole's epicentre, 5 picks/1 hit); 0.9-1.0 realizes 0.667; competitive bins
+  GOOD (0.7-0.8 realized 0.857, 0.5-0.6→0.60). **Diagnosis locked: NOT overfitting — it's structural overconfidence
+  in the 80-90% blowout bin. DO NOT lower k** (would break the good competitive bins); fix = soft minnow Elo floor / tail shrinkage.
+- **Champion race** (model P from 06-24 ratings × 06-24 odds, conv.8): Argentina **24.8**, Spain **19.5**, France 16.2,
+  England 9.4, Portugal 5.8, Brazil 4.4, Germany 3.9, Colombia 3.4, Norway 2.7, Netherlands 2.1. Edges: Argentina
+  **+14.0pp** (biggest, GREW again — market still 7.50), Spain **+6.1**, Colombia +1.8 (best ratio 2.12) (positives);
+  Netherlands **−2.7** (worst ratio), **England −2.1** (DROPPED: 0-0 Ghana cost 20 Elo, champ 10.8→9.4), Germany −1.9,
+  Brazil −1.4, Portugal −1.0, France +0.1 (≈market, #1 at 5.00). odds.csv 06-24 = FanDuel board UNCHANGED from 06-23 (single-book, flagged).
+- **Backtest (n=38 vs-market / 48 played)**: model LL **1.014** vs market **0.941** (gap narrowed to **0.073** from 0.090);
+  top-pick **61% each**; calibration.py n=38: Brier 0.613, LL 1.014. Edge-bet: 6/22 Argentina +7pp & 6/23 Colombia +16pp both cashed.
+- ratings.csv updated in place (8 Elo from 6/23: Portugal+19/Ghana+20/Croatia+13/Colombia+4 up; England−20/Uzbekistan−19/
+  Panama−13/DRCongo−4 down; comments+adj kept); snapshot ratings_2026-06-24.csv. **report.csv = 06-24 baseline**; report_2026-06-23 archived.
+- **Today predicted (6/24 Day 14, Group A/B/C MD3 — SIX matches/3 groups; ⚠️ standings/rotation context NOT in model)**:
+  *A:* Czechia v **Mexico** 15/24/**61** (Azteca **ALTITUDE**; Mexico +12.6pp but already won group → rotation → discount; pred **Mexico 2-0**),
+  South Africa v **South Korea** 10/20/**70** (BBVA; SK +12.9pp, cleanest edge; pred **SK 2-0**). *B:* Switzerland v Canada
+  **43**/28/29 (BC Place, Canada de-facto host; ≈market toss-up; pred **1-1**), Bosnia v Qatar **55**/26/20 (Lumen; model
+  −12.4pp on Bosnia, contrarian; dead rubber; pred **Bosnia 1-0**). *C (initially missed, added):* Scotland v **Brazil**
+  7.5/17.5/**75** (Hard Rock; Brazil +5.7pp but already top group → rotation; pred **Brazil 2-0**), **Morocco** v Haiti
+  **76**/16.5/7.5 (Mercedes-Benz; ≈market −4.2pp; pred **Morocco 2-0**). All six pre-logged.
+- **adj state**: still live: Canada −0.10 (Bombito), Uruguay −0.15 (de Arrascaeta), Brazil −0.12,
+  Netherlands −0.12, Germany −0.05, Spain −0.05, England −0.03, Argentina −0.03, France −0.02. Morocco 0 (Aguerd back).
+- **Schedule note: MD3 runs 3 groups/day (6 matches).** 6/24 = A+B+C. **Next slate 6/25 (Day 15) = D+E+F MD3 (6 matches**,
+  incl Group D: USA/Paraguay/Australia/Turkiye) — confirm exact fixtures/venues from schedule before running.
 
 Methodology baseline (2026-06-12 bootstrap):
 

@@ -1,31 +1,35 @@
-# Champion (outright winner) odds — consensus refreshed 2026-06-20 (per AGENTS.md conv. 8: re-fetch before backtest). Decimal odds.
-# 06-20 refresh: FOX Sports outright board (American, "as of 6-19/20", via foxsports.com world-cup-2026-champion-odds story) blended
-#   (simple mean) into the prior 06-18/19 3-book consensus for the 13 teams FOX quoted. Other teams + longshot tail = 06-18/19 / 06-12 carryover.
+# Champion (outright winner) odds — re-checked 2026-06-24 (per AGENTS.md conv. 8): FanDuel board UNCHANGED from 06-23
+#   (France +400/Spain +500/England +600/Argentina +650 "as of June 23" = identical). Numbers below carried, re-stamped. Decimal odds.
+# Champion (outright winner) odds — consensus refreshed 2026-06-23 (per AGENTS.md conv. 8: re-fetch before backtest). Decimal odds.
+# 06-23 refresh: FanDuel Sportsbook outright board "as of June 22" (American), via foxsports.com world-cup-2026-champion-odds story.
+#   Single-book (FanDuel) this pass — flagged; prior passes blended 3 books. American->decimal = 1 + A/100.
 # simulate.py strips the overround across the full 48-team field.
-# Market move 06-18->06-20: Morocco 44.0->39.0 (won 1-0 Scotland, 4 pts), USA 36.9->35.4 (2-0 Australia), Spain 7.47->6.98 (firmed),
-#   Brazil 12.57->12.28 (3-0 Haiti), Germany 16.1->15.1, Netherlands 19.9->18.9. France still clear favourite (~5.05). Turkiye/Paraguay tail not requoted.
+# Market move 06-22->06-23: Argentina FIRMED hard 9.00->7.50 (Messi brace vs Austria, all-time WC top scorer, clinch); Spain 6.50->6.00;
+#   France drifted 4.70->5.00 (still favourite); Portugal 11->12, Brazil/Germany 13->14, Netherlands 16->17, Colombia 41->51 (drift out).
+#   England 7.00 & Norway 31.0 unchanged. Only top-10 requoted on the FanDuel board; USA/Morocco/Belgium/Japan/Mexico/Uruguay/Switzerland
+#   + longshot tail = carryover from 06-22 (flagged — not requoted this pass).
 team,champion_odds_decimal
-France,5.05
-Spain,6.98
-England,7.13
-Argentina,9.02
-Portugal,10.90
-Brazil,12.28
-Germany,15.06
-Netherlands,18.94
-United States,35.43
-Norway,34.01
-Morocco,39.00
-Belgium,47.40
-Colombia,47.30
-Mexico,55.45
-Japan,52.91
-Switzerland,66.00
-Uruguay,81.00
+France,5.00
+Spain,6.00
+England,7.00
+Argentina,7.50
+Portugal,12.00
+Brazil,14.00
+Germany,14.00
+Netherlands,17.00
+Norway,31.00
+United States,34.00
+Morocco,36.00
+Belgium,36.00
+Colombia,51.00
+Japan,46.00
+Mexico,51.00
+Uruguay,71.00
+Switzerland,81.00
+# --- below: carryover (NOT on the 06-22 FanDuel board), longshot tail ---
 Senegal,126.0
 Ecuador,151.0
 Turkiye,151.0
-# --- below: 06-12 carryover (NOT requoted 06-18/20), longshot tail ---
 Croatia,81.0
 Sweden,101.0
 Austria,151.0

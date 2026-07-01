@@ -1,0 +1,15 @@
+# Day 10 (6/20 ET, Group E/F MD2) + Day 11 (6/21 ET, Group G/H MD2) — for update_ratings.py.
+# Double-sourced (ESPN scoreboard + Olympics.com/Yahoo/SBS/GMA recaps), fetched 2026-06-22. Score-only (xG still 403-blocked).
+# 6/20: Germany 2-1 Ivory Coast (Undav late winner, GER clinch), Ecuador 0-0 Curacao (Room 15 saves — WC record),
+#       Netherlands 5-1 Sweden (Brobbey x2/Gakpo x2), Japan 4-0 Tunisia (Tunisia=home at BBVA Monterrey).
+# 6/21: Belgium 0-0 Iran (BEL 10 men, red card), Egypt 3-1 New Zealand (Salah), Spain 4-0 Saudi Arabia (Yamal/Oyarzabal brace),
+#       Uruguay 2-2 Cape Verde (CPV 2 pts from 2 draws vs Spain & Uruguay).
+home,away,home_goals,away_goals
+Germany,Ivory Coast,2,1
+Ecuador,Curacao,0,0
+Netherlands,Sweden,5,1
+Tunisia,Japan,0,4
+Belgium,Iran,0,0
+Egypt,New Zealand,3,1
+Spain,Saudi Arabia,4,0
+Uruguay,Cape Verde,2,2

@@ -1,0 +1,9 @@
+# 2026-06-22 (Day 12, ET) Group I/J MD2 — final, double-sourced (ESPN scoreboard + FIFA match centre/FOX/Yahoo/NBC; fetched 06-23).
+# France 3-0 Iraq (Mbappe brace -> 16 career WC goals, Dembele; France clinch R32); Norway 3-2 Senegal (Haaland brace, Norway clinch);
+# Argentina 2-0 Austria (Messi brace 38'/90+5' -> 18 career WC goals, all-time WC top scorer; Argentina clinch);
+# Algeria 2-1 Jordan (Jordan eliminated). All four favourites held -> no minnow upset this slate.
+home,away,home_goals,away_goals
+France,Iraq,3,0
+Norway,Senegal,3,2
+Argentina,Austria,2,0
+Jordan,Algeria,1,2
