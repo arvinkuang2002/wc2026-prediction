@@ -112,6 +112,32 @@ def predict(team_a, team_b, ratings, strengths, cfg, venue=None, rest_diff=0.0):
     return {"lambda_a": la, "lambda_b": lb, "p_win_a": pa, "p_draw": pd_, "p_win_b": pb, "matrix": M}
 
 
+def tail_shrink_probs(p_win_a, p_draw, p_win_b, elo_a, elo_b, cfg):
+    """Conditional favourite-tail shrinkage (1X2 overlay; see config tail_shrink._doc).
+
+    Fires only when the favourite's win prob exceeds the cap AND the opponent's
+    Elo is below the minnow threshold. The score matrix is deliberately left
+    untouched — this corrects the documented blowout-bin over-confidence without
+    disturbing spreads/totals or simulate.py.
+    Returns (p_win_a, p_draw, p_win_b, triggered).
+    """
+    ts = cfg.get("tail_shrink")
+    if not ts:
+        return p_win_a, p_draw, p_win_b, False
+    p = [p_win_a, p_draw, p_win_b]
+    fav = 0 if p_win_a >= p_win_b else 2
+    opp_elo = elo_b if fav == 0 else elo_a
+    if p[fav] <= ts["cap"] or opp_elo >= ts["opponent_elo_below"]:
+        return p_win_a, p_draw, p_win_b, False
+    excess = (p[fav] - ts["cap"]) * (1.0 - ts["keep_excess"])
+    p[fav] -= excess
+    others = [i for i in range(3) if i != fav]
+    rest = p[others[0]] + p[others[1]]
+    p[others[0]] += excess * (p[others[0]] / rest)
+    p[others[1]] += excess * (p[others[1]] / rest)
+    return p[0], p[1], p[2], True
+
+
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser(description="Predict one match: python model.py 'Brazil' 'Morocco' [--venue 'Estadio Azteca']")
@@ -119,6 +145,8 @@ if __name__ == "__main__":
     ap.add_argument("--venue", default=None)
     ap.add_argument("--ratings", default=os.path.join(DATA_DIR, "ratings_example.csv"))
     ap.add_argument("--rest-diff", type=float, default=0.0, help="rest days advantage for team_a (negative if disadvantage)")
+    ap.add_argument("--tail-shrink", action="store_true",
+                    help="apply the conditional minnow tail-shrinkage overlay to the 1X2 output (config: tail_shrink)")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -132,6 +160,14 @@ if __name__ == "__main__":
     print(f"\n{args.team_a} vs {args.team_b}" + (f" @ {args.venue}" if args.venue else " (neutral)"))
     print(f"  expected goals: {r['lambda_a']:.2f} - {r['lambda_b']:.2f}")
     print(f"  P({args.team_a} win) = {r['p_win_a']:.1%} | P(draw) = {r['p_draw']:.1%} | P({args.team_b} win) = {r['p_win_b']:.1%}")
+    if args.tail_shrink:
+        sa, sd, sb, hit = tail_shrink_probs(
+            r["p_win_a"], r["p_draw"], r["p_win_b"],
+            ratings.at[args.team_a, "elo"], ratings.at[args.team_b, "elo"], cfg)
+        if hit:
+            print(f"  tail-shrink ON : P({args.team_a}) = {sa:.1%} | P(draw) = {sd:.1%} | P({args.team_b}) = {sb:.1%}  [minnow-tail overlay triggered]")
+        else:
+            print("  tail-shrink ON : not triggered (favourite <= cap or opponent Elo >= threshold)")
     M = r["matrix"]
     top = sorted(((M[i, j], i, j) for i in range(M.shape[0]) for j in range(M.shape[1])), reverse=True)[:5]
     print("  most likely scores: " + ", ".join(f"{i}-{j} ({p:.1%})" for p, i, j in top))

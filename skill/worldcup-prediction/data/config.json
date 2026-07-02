@@ -24,6 +24,12 @@
     "rest_per_day": 0.02,
     "_doc": "crowd_elo: Elo-equivalent points per unit of crowd-share difference (neutral-site quasi home advantage; full home ~= 80-100 Elo). Altitude: non-acclimatized team's lambda scaled, linearly interpolated from 1.0 at threshold to the penalty value at 2240m (Azteca). heat_total_mult indexed by venue heat_risk (0/1/2), applied to BOTH lambdas in uncovered stadiums (heat suppresses tempo/goals). rest_per_day: lambda multiplier per day of rest advantage in knockouts."
   },
+  "tail_shrink": {
+    "opponent_elo_below": 1650,
+    "cap": 0.70,
+    "keep_excess": 0.25,
+    "_doc": "Conditional favourite-tail shrinkage — the adopted fix for the 6x-confirmed minnow over-confidence hole (0.8-0.9 bin predicted ~0.84, realized ~0.43-0.56). Applies ONLY when the favourite's win prob exceeds cap AND the opponent's Elo is below opponent_elo_below: the excess above cap keeps keep_excess of itself, the rest is redistributed proportionally to draw/upset. Validated 2026-07-02 on the n=54 prediction log with a 2/3-1/3 time split: fit LL 1.006->0.925 (the minnow-disaster window), holdout LL 0.689->0.692 (~unharmed); 19/54 triggers, 13 hits / 6 misses = cheap tail insurance. A 1X2 post-processing overlay: it does NOT alter the score matrix or simulate.py. Opt-in via model.py --tail-shrink. Root-cause fix (replacing 1500/1550 floor-default Elo values with real eloratings.net values for the minnow tail) remains the priority data debt."
+  },
   "knockout": {
     "extra_time_lambda_factor": 0.33,
     "penalty_keeper_edge": 0.06,

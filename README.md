@@ -99,8 +99,11 @@ Live, self-scored during the 2026 tournament. Snapshot as of **2026-07-02**
   (predicted ~0.84, realized ~0.56): minnows hold favourites to a draw more often
   than an Elo+value model expects. Diagnosed as a *data* issue (soft 1500/1550 Elo
   floors on the minnow tail), **not** a reason to lower `k` — which would break the
-  well-calibrated competitive bins. A conditional tail-shrinkage layer is the fix
-  under evaluation.
+  well-calibrated competitive bins. Two fixes landed 2026-07-02: a validated
+  conditional tail-shrinkage overlay (`model.py --tail-shrink`, params documented in
+  `config.json`) and floor-default Elo replacement with live eloratings.net values
+  (Cape Verde 1550→1622). Global temperature scaling was **rejected** by holdout
+  testing — the model is only over-confident against minnows, not overall.
 - The engine's biggest single market disagreement to date (backing Ecuador vs
   Mexico at altitude) **lost** — logged, not buried. Edge ≠ profit; single-elim
   variance dominates small samples.

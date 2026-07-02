@@ -1,3 +1,7 @@
+# 2026-07-02 provisional post-R32 ratings (update_ratings.py from new_results_r32_2026-07-02_single_source.csv).
+# DATA FIX 2026-07-02: Cape Verde elo 1550.2 -> 1622 = live eloratings.net value (WebFetch eloratings.net/World.tsv same day).
+#   Root cause: bootstrapped at 1500 FLOOR DEFAULT (see ratings.csv history); the 6x minnow over-confidence hole traced to such floors.
+#   Other alive teams differ from live eloratings by only +-15~40 (normal path divergence, both real-value-anchored) -> left as-is for scale consistency.
 team,elo,mv_meur,adj,keeper,crowd,altitude_ok
 Mexico,1943.799794571537,195.0,0.0,0.3,1.0,1
 South Korea,1762.2981250416815,143.0,0.0,0.0,0.2,0
@@ -30,7 +34,7 @@ New Zealand,1484.4374787962852,35.0,0.0,0.0,0.1,0
 Spain,2146.8625530998,1265.0,-0.05,0.3,0.3,0
 Uruguay,1848.831427108951,405.0,-0.15,0.2,0.4,0
 Saudi Arabia,1638.0855427959852,37.0,0.0,0.0,0.1,0
-Cape Verde,1550.2204769952634,56.0,0.0,0.0,0.1,0
+Cape Verde,1622.0,56.0,0.0,0.0,0.1,0
 France,2120.673840055971,1530.0,-0.02,0.3,0.2,0
 Senegal,1827.314231594096,475.0,0.0,0.3,0.2,0
 Norway,1930.1662300079097,600.0,0.0,0.0,0.1,0
