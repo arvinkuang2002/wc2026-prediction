@@ -96,6 +96,12 @@ prediction to `wc2026/predictions_log.csv` for later calibration.
 4. After each round: `python scripts/calibration.py wc2026/predictions_log.csv`
    — report whether the model is over/underconfident and adjust `k` if a
    consistent bias shows across 15+ matches.
+5. **Before any backtest / model-vs-market comparison, re-fetch market data
+   first.** Refresh champion outright odds → `wc2026/odds.csv` and the 1X2
+   lines for the matches in scope, re-stamp the `#` header with the new fetch
+   date, then compute `edge`. Never compare the model against odds carried over
+   from a previous day; if a live fetch isn't possible, label the odds stale
+   (with date) and mark the edge provisional rather than reusing them silently.
 
 ## Output format
 

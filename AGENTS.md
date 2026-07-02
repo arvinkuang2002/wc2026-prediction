@@ -28,7 +28,7 @@ AGENTS.md                    # this file (CLAUDE.md / GEMINI.md symlink here)
 requirements.txt             # numpy + pandas — the only deps
 skill/worldcup-prediction/   # the engine (canonical copy — see note below)
   ├── SKILL.md               # operating manual — READ FIRST
-  ├── data/                  # groups/venues/bracket/config (bracket VERIFIED official 2026-06-12; config k RECALIBRATED 0.38→0.34 on 2026-06-19)
+  ├── data/                  # groups/venues/bracket/config (bracket VERIFIED official 2026-06-12; config k RECALIBRATED 0.38→0.34 on 2026-06-19; NOTE: this branch's 06-22~30 provisional predictions were computed at k=0.38 pre-merge — flagged for re-run at 0.34)
   ├── scripts/               # model.py / simulate.py / update_ratings.py / calibration.py (network-free, deterministic)
   └── references/            # factor-framework / data-sources / format-2026 / modeling
 wc2026/                      # working state (live data + outputs)
@@ -52,52 +52,40 @@ as the single source of truth.
 
 ## Current state (agents: update this section when it materially changes)
 
-As of **2026-06-19** (see docs/sessions/2026-06-19.md; the 06-12 bootstrap below remains the methodology baseline):
+As of **2026-06-24** (see docs/sessions/2026-06-24.md; the 06-12 bootstrap below remains the methodology baseline):
 
-- Day 8 in — **A/B MD2, three favourites home + one draw** (double-sourced ESPN+
-  FOX+FIFA+Sky/CBC/Yahoo/Al Jazeera/Opta): Czechia 1-1 South Africa (Sadilek 6',
-  Mokoena 83' pen), Switzerland 4-1 Bosnia (Manzambi brace; Bosnia red 80'),
-  Canada 6-0 Qatar (J.David hat-trick; Qatar two reds; Koné stretchered off —
-  Canada's first-ever WC win + record CONCACAF WC margin), Mexico 1-0 South Korea
-  (Romo 50' off GK error; Mexico first into KO, tops Group A). Elo score-only:
-  Mexico +19.5→1902, Switzerland +14.7→1887, Canada +23.2→1814, Czechia −13.9→1696.
-- **★ k RECALIBRATED 0.38 → 0.34** (executed yesterday's pre-registered trigger).
-  calibration.py (n=26) shows a CONSISTENT over-confidence signature — predictions
-  >~0.55 realize lower (0.6-0.7 0.641 vs 0.429; 0.8-0.9 0.842 vs 0.333; 0.9-1.0
-  0.938 vs 0.500), <~0.5 realize higher (0.1-0.2 0.150 vs 0.278, n=18) = distribution
-  too spread; model log-loss 1.112 now slightly worse than uniform 1.099. Empirical
-  k-sweep over all 28 played matches: log-loss falls monotonically as k drops
-  (0.38=0.999→0.34=0.978→0.30=0.965). Stepped ONE notch to 0.34 (not to the 0.30
-  sweep-optimum — avoid overfitting the draw-heavy opening fortnight; stay anchored
-  to original market calibration). Documented in config.json _doc.
-- Champion top 15 (k=0.34 baseline) — **the k recalibration, NOT Day-8 results, is
-  the dominant driver**; deltas split in docs/sessions/2026-06-19.md. New baseline:
-  Argentina 18.50, Spain 17.20, France 16.63, England 10.35, Portugal 5.51,
-  Brazil 4.54, Germany 4.23, Colombia 4.13. k cut compresses the title race
-  (Spain −2.4 / France −1.2 / Argentina −1.1 from k alone) and lifts mid-tier
-  (Germany/Norway/Netherlands/Mexico/Switzerland). **Edge picture rewritten by k:**
-  Spain/France/England positive edges shrank (+3.8/+4.1/+1.1 → +2.0/+2.6/+0.3) —
-  evidence they were partly over-confidence artifacts. **Argentina +10.6pp is now
-  the lone robust large edge**; Colombia +2.2. Negatives Portugal −3.9 / Brazil
-  −3.4 / Netherlands −1.8.
-- **Backtest 26 model-vs-market matches: gap narrowed to 0.131** (model 1.112 vs
-  market 0.981, < 6/18's 0.154). Day-8 single day ≈ tie (model 0.726 vs 0.721;
-  model better on Switzerland/Canada/Mexico, lost the Czechia divergence). Edge
-  bets 21 × −9.80u (−47% ROI, up from −57%; Day-8 Switzerland[H]+0.58 & Mexico[H]
-  +0.95 cashed, Czechia[H] lost → **first positive day +0.53u**).
-- Registered divergence record: "model more bullish on the favourite" now **1/6**
-  (USA✗/Ecuador✗/Uruguay drew/Argentina✓/Portugal✗/**Czechia +11.6pp drew/MISS**).
-  Only clean hit remains Argentina. Switzerland +5pp secondary same-direction HIT.
-- **One adj change this run: United States −0.05** (Pulisic fitness hedge — calf,
-  3 missed sessions, individual training only, not cleared 6/18 but staff "confident
-  he'll play"; reversible if he starts; Yahoo/NBC/CBS). Neymar out vs Haiti is
-  pre-tournament, already inside Brazil's −0.12 (not double-counted). Uruguay −0.08
-  & Canada −0.10 held (Koné new injury to re-assess next game).
-- Next-day headline divergence (6/19 ET, Day 9 C/D MD2, registered, watch only):
-  **United States v Australia — model USA 51% vs market 60% (−8.5pp), model now
-  BEARISH on the favourite** (opposite of last week's tilt; driven by k compression
-  + USA Elo 1801 + Pulisic adj). Secondary same-direction: **Brazil v Haiti −4.0pp**.
-  Scotland-Morocco & Turkiye-Paraguay ≈ market.
+> ⚠️ **k divergence note (merge 2026-07-01):** canonical `config.json` was RECALIBRATED **0.38→0.34 on 2026-06-19** (origin/main commit ded5042). This Current-state narrative and ALL 06-22~30 provisional R32 work on this branch were computed at **k=0.38**, and the R32 ratings snapshot is single-source. Both are flagged — re-run against k=0.34 + double-sourced results before treating any 06-22~30 edge as canonical. See docs/sessions/2026-06-30.md.
+
+- **MD2 done; MD3 begun. 48 group matches recorded (through Day 13).** Day 13 (6/23, K/L MD2): **Portugal 5-0
+  Uzbekistan** (Ronaldo brace), **Colombia 1-0 DR Congo** (+16pp edge cashed but only 1-0, DRC nearly held again),
+  **England 0-0 Ghana** (model 80.3% H → **minnow hole #6**), **Panama 0-1 Croatia** (Budimir). Model **3/4 top-picks**,
+  still beat market LL 0.704 vs 0.776 (won even England 0-0 on LL). (Day 12 6/22 I/J: France 3-0 Iraq, Norway 3-2 Senegal,
+  Argentina 2-0 Austria [Messi → all-time WC top scorer; +7pp edge cashed], Algeria 2-1 Jordan — model 4/4.) Elo score-only.
+- **Minnow over-confidence is THE systematic hole (6× confirmed).** Cape Verde 0-0 Spain, NZ 2-2 Iran, DR Congo 1-1
+  Portugal, Egypt 1-1 Belgium, Ecuador 0-0 Curacao, **England 0-0 Ghana**. Calibration 06-24 (n=38): **0.8-0.9 bin
+  realizes 0.20** (predicted 0.846 — the hole's epicentre, 5 picks/1 hit); 0.9-1.0 realizes 0.667; competitive bins
+  GOOD (0.7-0.8 realized 0.857, 0.5-0.6→0.60). **Diagnosis locked: NOT overfitting — it's structural overconfidence
+  in the 80-90% blowout bin. DO NOT lower k** (would break the good competitive bins); fix = soft minnow Elo floor / tail shrinkage.
+- **Champion race** (model P from 06-24 ratings × 06-24 odds, conv.8): Argentina **24.8**, Spain **19.5**, France 16.2,
+  England 9.4, Portugal 5.8, Brazil 4.4, Germany 3.9, Colombia 3.4, Norway 2.7, Netherlands 2.1. Edges: Argentina
+  **+14.0pp** (biggest, GREW again — market still 7.50), Spain **+6.1**, Colombia +1.8 (best ratio 2.12) (positives);
+  Netherlands **−2.7** (worst ratio), **England −2.1** (DROPPED: 0-0 Ghana cost 20 Elo, champ 10.8→9.4), Germany −1.9,
+  Brazil −1.4, Portugal −1.0, France +0.1 (≈market, #1 at 5.00). odds.csv 06-24 = FanDuel board UNCHANGED from 06-23 (single-book, flagged).
+- **Backtest (n=38 vs-market / 48 played)**: model LL **1.014** vs market **0.941** (gap narrowed to **0.073** from 0.090);
+  top-pick **61% each**; calibration.py n=38: Brier 0.613, LL 1.014. Edge-bet: 6/22 Argentina +7pp & 6/23 Colombia +16pp both cashed.
+- ratings.csv updated in place (8 Elo from 6/23: Portugal+19/Ghana+20/Croatia+13/Colombia+4 up; England−20/Uzbekistan−19/
+  Panama−13/DRCongo−4 down; comments+adj kept); snapshot ratings_2026-06-24.csv. **report.csv = 06-24 baseline**; report_2026-06-23 archived.
+- **Today predicted (6/24 Day 14, Group A/B/C MD3 — SIX matches/3 groups; ⚠️ standings/rotation context NOT in model)**:
+  *A:* Czechia v **Mexico** 15/24/**61** (Azteca **ALTITUDE**; Mexico +12.6pp but already won group → rotation → discount; pred **Mexico 2-0**),
+  South Africa v **South Korea** 10/20/**70** (BBVA; SK +12.9pp, cleanest edge; pred **SK 2-0**). *B:* Switzerland v Canada
+  **43**/28/29 (BC Place, Canada de-facto host; ≈market toss-up; pred **1-1**), Bosnia v Qatar **55**/26/20 (Lumen; model
+  −12.4pp on Bosnia, contrarian; dead rubber; pred **Bosnia 1-0**). *C (initially missed, added):* Scotland v **Brazil**
+  7.5/17.5/**75** (Hard Rock; Brazil +5.7pp but already top group → rotation; pred **Brazil 2-0**), **Morocco** v Haiti
+  **76**/16.5/7.5 (Mercedes-Benz; ≈market −4.2pp; pred **Morocco 2-0**). All six pre-logged.
+- **adj state**: still live: Canada −0.10 (Bombito), Uruguay −0.15 (de Arrascaeta), Brazil −0.12,
+  Netherlands −0.12, Germany −0.05, Spain −0.05, England −0.03, Argentina −0.03, France −0.02. Morocco 0 (Aguerd back).
+- **Schedule note: MD3 runs 3 groups/day (6 matches).** 6/24 = A+B+C. **Next slate 6/25 (Day 15) = D+E+F MD3 (6 matches**,
+  incl Group D: USA/Paraguay/Australia/Turkiye) — confirm exact fixtures/venues from schedule before running.
 
 Methodology baseline (2026-06-12 bootstrap):
 
@@ -163,6 +151,15 @@ python3 wc2026/review_checks.py
 7. Log every pre-match prediction to `wc2026/predictions_log.csv`
    (`p_home,p_draw,p_away,outcome`) and run `calibration.py` once 15+ matches
    accumulate; only then consider re-tuning k.
+8. **Re-fetch market data before every backtest / model-vs-market run.** Any
+   time you compute `edge` or compare the model against the market (daily
+   report's "模型vs市场", champion-edge table, single-match value calls),
+   first refresh the relevant odds — champion outright → `wc2026/odds.csv`,
+   plus the 1X2 lines for the matches in scope — and re-stamp the file's `#`
+   header with the new fetch date. Never run the comparison against odds from a
+   prior day. If a live fetch genuinely isn't possible, do NOT silently reuse
+   stale numbers: label them stale with their fetch date in the output and flag
+   that the edge is provisional.
 
 ## Environment
 

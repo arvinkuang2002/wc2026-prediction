@@ -1,56 +1,57 @@
 team,elo,mv_meur,adj,keeper,crowd,altitude_ok
-Mexico,1902.275046244063,195.0,0.0,0.3,1.0,1
-South Korea,1785.7048680447513,143.0,0.0,0.0,0.2,0
-South Africa,1506.120715950501,46.0,0.0,0.0,0.1,1
-Czechia,1695.8993697606845,190.0,0.0,0.0,0.1,0
-Canada,1813.910543171178,205.0,-0.1,0.0,0.8,0
-Switzerland,1886.8587644549216,335.0,0.0,0.2,0.1,0
-Qatar,1545.6807332329536,20.0,0.0,0.0,0.1,0
-Bosnia and Herzegovina,1579.5499591409468,150.0,0.0,0.0,0.2,0
-Brazil,1978.8182738996336,915.0,-0.12,0.8,0.5,0
-Morocco,1818.1817261003664,490.0,-0.05,0.3,0.2,0
-Scotland,1663.3296149964417,177.0,0.0,0.0,0.1,0
-Haiti,1531.6703850035583,56.0,0.0,0.0,0.4,0
-# United States adj -0.05 (set 2026-06-19): cautionary hedge on Christian Pulisic's fitness for the Australia match — calf
-# knock vs Paraguay (came off at half), missed 3 team training sessions, individual training only and NOT cleared as of 6/18,
-# though Pochettino/teammates "relatively confident he'll play." Talisman; genuine game-time decision. Sources: Yahoo/NBC/CBS
-# (2026-06-18). Reversible — drop to 0 if he is confirmed to start. |adj|<=0.30.
-United States,1801.3634632732148,380.0,-0.05,0.2,1.0,0
-Paraguay,1778.6365367267852,158.0,0.0,0.0,0.3,0
-Australia,1825.5653686159253,74.0,0.0,0.0,0.1,0
-Turkiye,1859.4346313840745,475.0,0.0,0.0,0.3,0
-Germany,1940.1588652178168,1000.0,-0.05,0.4,0.2,0
-Ecuador,1896.0024652682623,377.0,0.0,0.0,0.5,1
-Ivory Coast,1691.9975347317377,530.0,0.0,0.0,0.1,0
-Curacao,1491.8411347821832,26.0,0.0,0.0,0.2,0
-Netherlands,1944.992492738405,840.0,-0.12,0.2,0.1,0
-Japan,1909.007507261595,280.0,0.0,0.0,0.2,0
-Tunisia,1587.1624836270823,70.0,0.0,0.0,0.1,0
-Sweden,1702.8375163729177,430.0,0.0,0.0,0.1,0
-Belgium,1879.2709042481888,545.0,0.0,1.0,0.1,0
-Iran,1739.3631159181732,33.0,0.0,0.0,0.2,0
-Egypt,1673.7290957518114,135.0,0.0,0.0,0.1,0
-New Zealand,1515.6368840818268,35.0,0.0,0.0,0.1,0
-Spain,2133.113496801166,1265.0,-0.05,0.3,0.3,0
-# Uruguay adj -0.08 (set 2026-06-16, carried forward): reflects ONLY de Arrascaeta's broken collarbone (multi-week absence
-# of the primary creator, affects future group games). Match-specific CB doubts (R.Araujo/Gimenez) were retired after the
-# Saudi match. Sources: Sports Mole / ESPN / VAVEL (2026-06-15). Not stacked on Elo updates; |adj|<=0.30. Revisit on fitness news.
-Uruguay,1876.2758206247645,405.0,-0.08,0.2,0.4,0
-Saudi Arabia,1650.7241793752355,37.0,0.0,0.0,0.1,0
-Cape Verde,1523.886503198834,56.0,0.0,0.0,0.1,0
-France,2081.4960441660787,1530.0,-0.02,0.3,0.2,0
-Senegal,1850.503955833921,475.0,0.0,0.3,0.2,0
-Norway,1926.331987292041,600.0,0.0,0.0,0.1,0
-Iraq,1587.668012707959,21.0,0.0,0.0,0.2,0
-Argentina,2123.5125220015043,820.0,-0.03,0.8,0.6,0
-Austria,1842.1829564936168,273.0,0.0,0.0,0.1,0
-Algeria,1719.4874779984957,260.0,0.0,0.0,0.2,0
-Jordan,1664.8170435063826,20.0,0.0,0.0,0.1,0
-Portugal,1967.6990476356368,1020.0,0.0,0.3,0.3,0
-Colombia,1996.110500124966,305.0,0.0,0.0,0.6,1
-Uzbekistan,1713.889499875034,70.0,0.0,0.0,0.1,0
-DR Congo,1571.3009523643632,150.0,0.0,0.0,0.1,0
-England,2049.81346205657,1310.0,-0.03,0.2,0.2,0
-Croatia,1886.1865379434296,385.0,0.0,0.2,0.2,0
-Panama,1700.144065675646,35.0,0.0,0.0,0.5,0
-Ghana,1652.855934324354,230.0,0.0,0.0,0.1,0
+# 2026-06-22: Elo updated in place from Day 10+11 results (update_ratings.py, score-only). 16 teams moved: Egypt+22/Cape Verde+19/NED+19/Japan+13/GER+10/Iran+10 up; Ecuador-21/NZ-21/Uruguay-19/Sweden-19/Tunisia-13/CIV-10 down; Spain+6/SaudiArabia-6/BEL-10/Curacao+21. snapshot=ratings_2026-06-22.csv. adj/keeper/crowd + prior comments preserved.
+# 2026-06-23: Elo updated in place from Day 12 (6/22, Group I/J MD2) results (update_ratings.py, score-only). 8 teams moved: Argentina+12/Norway+20/Algeria+21/France+5 up; Jordan-21/Senegal-20/Austria-12/Iraq-5 down. snapshot=ratings_2026-06-23.csv. adj/keeper/crowd + prior comments preserved.
+# 2026-06-24: Elo updated in place from Day 13 (6/23, Group K/L MD2) results (update_ratings.py, score-only). 8 teams moved: Portugal+19/Ghana+20/Croatia+13/Colombia+4 up; England-20 (held 0-0 by Ghana)/Uzbekistan-19/Panama-13/DRCongo-4 down. snapshot=ratings_2026-06-24.csv. adj/keeper/crowd + prior comments preserved.
+Mexico,1882.764261907636,195.0,0.0,0.3,1.0,1
+South Korea,1805.2156523811784,143.0,0.0,0.0,0.2,0
+South Africa,1492.235738092364,46.0,0.0,0.0,0.1,1
+Czechia,1709.7843476188216,190.0,0.0,0.0,0.1,0
+Canada,1790.7486631500915,205.0,-0.1,0.0,0.8,0
+Switzerland,1872.15738674596,335.0,0.0,0.2,0.1,0
+Qatar,1568.84261325404,20.0,0.0,0.0,0.1,0
+Bosnia and Herzegovina,1594.2513368499085,150.0,0.0,0.0,0.2,0
+Brazil,1985.01600783358,915.0,-0.12,0.8,0.5,0
+# Morocco adj reset -0.05 -> 0.0 (2026-06-19): the -0.05 was Aguerd missing the MD1 opener vs Brazil;
+# he is available again for MD2 vs Scotland, so the injury adj no longer applies (per 06-18 cleanup note).
+Morocco,1832.7227719619095,490.0,0.0,0.3,0.2,0
+Scotland,1648.7885691348986,177.0,0.0,0.0,0.1,0
+Haiti,1525.472651069612,56.0,0.0,0.0,0.4,0
+United States,1841.471446984937,380.0,0.0,0.2,1.0,0
+Paraguay,1809.3478365836772,158.0,0.0,0.0,0.3,0
+Australia,1785.457384904203,74.0,0.0,0.0,0.1,0
+Turkiye,1828.7233315271824,475.0,0.0,0.0,0.3,0
+Germany,1949.825245436525,1000.0,-0.05,0.4,0.2,0
+Ecuador,1875.4498993424666,377.0,0.0,0.0,0.5,1
+Ivory Coast,1682.3311545130296,530.0,0.0,0.0,0.1,0
+Curacao,1512.393700707979,26.0,0.0,0.0,0.2,0
+Netherlands,1963.6278308149153,840.0,-0.12,0.2,0.1,0
+Japan,1921.7160229056883,280.0,0.0,0.0,0.2,0
+Tunisia,1574.453967982989,70.0,0.0,0.0,0.1,0
+Sweden,1684.2021782964073,430.0,0.0,0.0,0.1,0
+Belgium,1869.7147617401617,545.0,0.0,1.0,0.1,0
+Iran,1748.9192584262003,33.0,0.0,0.0,0.2,0
+Egypt,1695.2532866480856,135.0,0.0,0.0,0.1,0
+New Zealand,1494.1126931855526,35.0,0.0,0.0,0.1,0
+Spain,2138.6060951719583,1265.0,-0.05,0.3,0.3,0
+# Uruguay adj -0.15 (2026-06-15, sources: Sports Mole / ESPN / VAVEL team news): de Arrascaeta OUT (broken collarbone,
+# primary creator), Araujo (calf) & Gimenez (ankle/discomfort) both doubtful/out — 1 playmaker + 2 first-choice CBs missing
+# vs Saudi Arabia. New tournament-time news not in season Elo; magnitude within |adj|<=0.30. Revisit when squad fitness clears.
+Uruguay,1857.0878850367928,405.0,-0.15,0.2,0.4,0
+Saudi Arabia,1645.2315810044431,37.0,0.0,0.0,0.1,0
+Cape Verde,1543.0744387868056,56.0,0.0,0.0,0.1,0
+France,2086.313772652697,1530.0,-0.02,0.3,0.2,0
+Senegal,1830.8752073616647,475.0,0.0,0.3,0.2,0
+Norway,1945.9607357642974,600.0,0.0,0.0,0.1,0
+Iraq,1582.8502842213404,21.0,0.0,0.0,0.2,0
+Argentina,2135.908441029895,820.0,-0.03,0.8,0.6,0
+Austria,1829.7870374652266,273.0,0.0,0.0,0.1,0
+Algeria,1740.5857734822373,260.0,0.0,0.0,0.2,0
+Jordan,1643.718748022641,20.0,0.0,0.0,0.1,0
+Portugal,1986.5297992572962,1020.0,0.0,0.3,0.3,0
+Colombia,2000.099278399678,305.0,0.0,0.0,0.6,1
+Uzbekistan,1695.0587482533747,70.0,0.0,0.0,0.1,0
+DR Congo,1567.312174089651,150.0,0.0,0.0,0.1,0
+England,2029.4318083892147,1310.0,-0.03,0.2,0.2,0
+Croatia,1898.947693775617,385.0,0.0,0.2,0.2,0
+Panama,1687.3829098434587,35.0,0.0,0.0,0.5,0
+Ghana,1673.2375879917095,230.0,0.0,0.0,0.1,0

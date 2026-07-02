@@ -1,29 +1,36 @@
-# Champion (outright winner) odds — consensus of 3 books, fetched 2026-06-12. Decimal odds.
-# Book1 = bet365 (fractional, ~10-11 Jun). Book2 = Kalshi via covers.com. Book3 = US sportsbook full-48 list (Yahoo/CBS).
-# Value = mean of available books per team. simulate.py strips the overround across the full 48-team field.
-# Top of market: Spain ~5.75, France ~6.24 (Spain narrow favourite, ~17% implied pre-strip).
+# Champion (outright winner) odds — re-checked 2026-06-24 (per AGENTS.md conv. 8): FanDuel board UNCHANGED from 06-23
+#   (France +400/Spain +500/England +600/Argentina +650 "as of June 23" = identical). Numbers below carried, re-stamped. Decimal odds.
+# Champion (outright winner) odds — consensus refreshed 2026-06-23 (per AGENTS.md conv. 8: re-fetch before backtest). Decimal odds.
+# 06-23 refresh: FanDuel Sportsbook outright board "as of June 22" (American), via foxsports.com world-cup-2026-champion-odds story.
+#   Single-book (FanDuel) this pass — flagged; prior passes blended 3 books. American->decimal = 1 + A/100.
+# simulate.py strips the overround across the full 48-team field.
+# Market move 06-22->06-23: Argentina FIRMED hard 9.00->7.50 (Messi brace vs Austria, all-time WC top scorer, clinch); Spain 6.50->6.00;
+#   France drifted 4.70->5.00 (still favourite); Portugal 11->12, Brazil/Germany 13->14, Netherlands 16->17, Colombia 41->51 (drift out).
+#   England 7.00 & Norway 31.0 unchanged. Only top-10 requoted on the FanDuel board; USA/Morocco/Belgium/Japan/Mexico/Uruguay/Switzerland
+#   + longshot tail = carryover from 06-22 (flagged — not requoted this pass).
 team,champion_odds_decimal
-Spain,5.75
-France,6.24
-England,8.75
-Portugal,9.28
-Argentina,11.04
-Brazil,11.08
-Germany,16.43
-Netherlands,20.31
-Norway,37.0
-Belgium,38.74
-Colombia,45.5
-Morocco,51.75
-Mexico,55.24
-Japan,54.91
-United States,56.75
-Senegal,101.0
-Uruguay,67.0
-Turkiye,80.0
+France,5.00
+Spain,6.00
+England,7.00
+Argentina,7.50
+Portugal,12.00
+Brazil,14.00
+Germany,14.00
+Netherlands,17.00
+Norway,31.00
+United States,34.00
+Morocco,36.00
+Belgium,36.00
+Colombia,51.00
+Japan,46.00
+Mexico,51.00
+Uruguay,71.00
+Switzerland,81.00
+# --- below: carryover (NOT on the 06-22 FanDuel board), longshot tail ---
+Senegal,126.0
+Ecuador,151.0
+Turkiye,151.0
 Croatia,81.0
-Ecuador,81.0
-Switzerland,100.0
 Sweden,101.0
 Austria,151.0
 Canada,151.0
