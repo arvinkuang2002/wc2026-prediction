@@ -1,0 +1,17 @@
+# 2026-06-29 ~ 07-01 Round of 32 results (10 of 16 played). Fetched 2026-07-02 via workflow
+# (CBS Sports bracket page + Yahoo for USA match; SI schedule page cross-ref). SINGLE-SOURCE-grade:
+# the two dedicated double-source fetch agents hit session limits -> re-verify before canonical merge.
+# Scores are final incl extra time; penalties recorded as the drawn aet score (Elo convention).
+# aet/pens: Germany-Paraguay 1-1 pens (PAR adv); Netherlands-Morocco 1-1 pens (MAR adv); Belgium 3-2 Senegal aet.
+# Brazil-Japan 2-1 assumed 90' (source did not flag aet).
+home,away,home_goals,away_goals
+Brazil,Japan,2,1
+Germany,Paraguay,1,1
+Netherlands,Morocco,1,1
+Ivory Coast,Norway,1,2
+South Africa,Canada,0,1
+France,Sweden,3,0
+Mexico,Ecuador,2,0
+England,DR Congo,2,1
+United States,Bosnia and Herzegovina,2,0
+Belgium,Senegal,3,2

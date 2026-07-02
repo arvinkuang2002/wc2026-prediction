@@ -96,23 +96,24 @@ date,home,away,venue,p_home,p_draw,p_away,mkt_oh,mkt_od,mkt_oa,outcome
 # 2026-06-29/30 Round of 32 provisional predictions.
 # Based on provisional single-source MD3 Elo update file wc2026/ratings_r32_2026-06-29_provisional.csv,
 # plus venue context, knockout rest differential, and ET/penalty advancement model. Market odds intentionally blank: incomplete live market coverage.
-2026-06-29,Brazil,Japan,NRG Stadium,0.533,0.262,0.206,,,,
-2026-06-29,Germany,Paraguay,Gillette Stadium,0.568,0.254,0.178,,,,
-2026-06-29,Netherlands,Morocco,Estadio BBVA,0.443,0.291,0.266,,,,
-2026-06-30,Ivory Coast,Norway,AT&T Stadium,0.206,0.262,0.533,,,,
+2026-06-29,Brazil,Japan,NRG Stadium,0.533,0.262,0.206,,,,H
+2026-06-29,Germany,Paraguay,Gillette Stadium,0.568,0.254,0.178,,,,D
+2026-06-29,Netherlands,Morocco,Estadio BBVA,0.443,0.291,0.266,,,,D
+2026-06-30,Ivory Coast,Norway,AT&T Stadium,0.206,0.262,0.533,,,,A
 
 # 2026-06-30/07-02 R32 remaining fixtures (provisional). Basis: ratings_r32_2026-06-29_provisional.csv (single-source MD3).
 # Pairings reconstructed from group standings; T3=Ecuador CONFIRMED (Mexico-Ecuador). Market blank (mixed live coverage). Dates approximate — R32 calendar not in repo.
-2026-06-30,South Africa,Canada,SoFi Stadium,0.102,0.194,0.704,,,,
-2026-07-01,France,Sweden,MetLife Stadium,0.781,0.155,0.064,,,,
-2026-07-01,Mexico,Ecuador,Estadio Azteca,0.348,0.289,0.363,,,,
-2026-07-01,England,DR Congo,Mercedes-Benz Stadium,0.842,0.117,0.042,,,,
-2026-07-01,United States,Bosnia and Herzegovina,Levi's Stadium,0.654,0.218,0.129,,,,
-2026-07-02,Portugal,Croatia,BMO Field,0.505,0.269,0.226,,,,
-2026-07-02,Spain,Austria,SoFi Stadium,0.744,0.174,0.082,,,,
+2026-06-30,South Africa,Canada,SoFi Stadium,0.102,0.194,0.704,,,,A
+2026-07-01,France,Sweden,MetLife Stadium,0.781,0.155,0.064,,,,H
+2026-07-01,Mexico,Ecuador,Estadio Azteca,0.348,0.289,0.363,,,,H
+2026-07-01,England,DR Congo,Mercedes-Benz Stadium,0.842,0.117,0.042,,,,H
+2026-07-01,United States,Bosnia and Herzegovina,Levi's Stadium,0.654,0.218,0.129,,,,H
+2026-07-02,Portugal,Croatia,BMO Field,0.488,0.273,0.239,1.74,3.75,4.9,
+2026-07-02,Spain,Austria,SoFi Stadium,0.704,0.194,0.102,1.33,5.25,9.5,
 2026-07-02,Argentina,Cape Verde,Hard Rock Stadium,0.940,0.050,0.011,,,,
 2026-07-02,Colombia,Ghana,Arrowhead Stadium,0.685,0.209,0.106,,,,
 2026-07-02,Australia,Egypt,AT&T Stadium,0.380,0.288,0.331,,,,
+# 2026-07-02 refresh: Spain-Austria / Portugal-Croatia / Switzerland-Algeria re-predicted at canonical k=0.34 + ratings_2026-07-02 (post-R32 Elo); market = DraftKings via ESPN (single book, fetched 07-02).
 # 2026-07-02 R32 M82/M85 — third-place opponents CONFIRMED (user 06-30): T6=Senegal(Belgium), T7=Algeria(Switzerland). Provisional single-source Elo, market blank.
-2026-07-02,Belgium,Senegal,Lumen Field,0.381,0.288,0.331,,,,
-2026-07-02,Switzerland,Algeria,BC Place,0.486,0.274,0.240,,,,
+2026-07-02,Belgium,Senegal,Lumen Field,0.381,0.288,0.331,,,,D
+2026-07-02,Switzerland,Algeria,BC Place,0.471,0.277,0.252,1.83,3.75,4.0,
