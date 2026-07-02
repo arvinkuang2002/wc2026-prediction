@@ -54,6 +54,15 @@ as the single source of truth.
 
 As of **2026-06-24** (see docs/sessions/2026-06-24.md; the 06-12 bootstrap below remains the methodology baseline):
 
+> ✅ **Optimization landed 2026-07-02** (docs/sessions/2026-07-02.md): (1) the minnow
+> blowout-bin fix is now IMPLEMENTED as an opt-in 1X2 overlay — `model.py --tail-shrink`,
+> params in config `tail_shrink` (opponent Elo<1650, cap 0.70, keep 25% of excess;
+> validated on n=54 time-split: fit LL 1.006→0.925, holdout ~unharmed). It does NOT touch
+> the score matrix or simulate.py. (2) Root-cause data fix begun: Cape Verde 1550→1622
+> (live eloratings.net 07-02; was a 1500 floor-default bootstrap). Remaining floor-default
+> minnows are eliminated teams — fix on sight if any re-enter scope. (3) Global temperature
+> scaling / lowering k REJECTED by holdout — do not revisit without new evidence.
+
 > ⚠️ **k divergence note (merge 2026-07-01):** canonical `config.json` was RECALIBRATED **0.38→0.34 on 2026-06-19** (origin/main commit ded5042). This Current-state narrative and ALL 06-22~30 provisional R32 work on this branch were computed at **k=0.38**, and the R32 ratings snapshot is single-source. Both are flagged — re-run against k=0.34 + double-sourced results before treating any 06-22~30 edge as canonical. See docs/sessions/2026-06-30.md.
 
 - **MD2 done; MD3 begun. 48 group matches recorded (through Day 13).** Day 13 (6/23, K/L MD2): **Portugal 5-0
@@ -116,9 +125,10 @@ python3 skill/worldcup-prediction/scripts/simulate.py \
   --ratings wc2026/ratings.csv --results wc2026/results.csv \
   --odds wc2026/odds.csv --sims 20000 -o wc2026/report.csv
 
-# single match (always pass --venue when known)
+# single match (always pass --venue when known; add --tail-shrink vs minnow
+# opponents — the validated blowout-bin overlay, see config tail_shrink._doc)
 python3 skill/worldcup-prediction/scripts/model.py "Brazil" "Morocco" \
-  --venue "Estadio BBVA" --ratings wc2026/ratings.csv
+  --venue "Estadio BBVA" --ratings wc2026/ratings.csv --tail-shrink
 
 # after a matchday: append results to wc2026/results.csv, then
 python3 skill/worldcup-prediction/scripts/update_ratings.py \
